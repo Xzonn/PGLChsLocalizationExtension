@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="m_aa_1">脚印地垫</string>
+	<string id="m_aa_2">查看更多</string>
+	
+	<string id="f_af_1">收到了梦境好友申请。</string>
+	<string id="f_af_2">可以在这只宝可梦的家园与它成为梦境好友。
+要前往它的家园吗？
+</string>
+	<string id="f_af_3">宝可梦的昵称：</string>
+	<string id="f_af_4">PGL昵称：</string>
+	<string id="f_af_5">[arg0]</string>
+	<string id="f_af_6">初训家：</string>
+	<string id="f_af_7">等级：</string>
+	<string id="f_af_8">属性：</string>
+	<string id="f_af_9">性别：</string>
+	<string id="f_af_10">性格：</string>
+	<string id="f_af_12">[YYYY/MM/DD　hh:mm]</string>
+	<string id="f_af_13">做过的事：</string>
+	<string id="f_af_14">申请成为梦境好友</string>
+	<string id="f_af_15">浇水</string>
+	<string id="f_af_16">交换</string>
+	<string id="f_af_17">关闭</string>
+	<string id="f_af_18">前往这只宝可梦的家园</string>
+	
+	<string id="m_af_1">查看详情</string>
+	<string id="m_af_2">查看地垫</string>
+	<string id="m_af_3">来访记录</string>
+	<string id="m_af_4">日期</string>
+	<string id="m_af_5">宝可梦</string>
+	<string id="m_af_6">昵称</string>
+	<string id="m_af_7">关系</string>
+	<string id="m_af_8">行动</string>
+	<string id="m_af_9">[YYYY/MM/DD　hh:mm]</string>
+	<string id="m_af_10">[arg0]</string>
+	<string id="m_af_11">宝可梦的昵称：</string>
+	<string id="m_af_12">PGL昵称：</string>
+	<string id="m_af_13">[arg0]</string>
+	<string id="m_af_14">m_af_14</string>
+	
+	<string id="m_ac_1">发现了脚印。</string>
+	<string id="m_ac_2">可以向留下脚印的宝可梦申请成为梦境好友。
+去它的家园提出申请吧。</string>
+	<string id="m_ac_3">宝可梦的昵称：</string>
+	<string id="m_ac_4">PGL昵称：</string>
+	<string id="m_ac_5">[arg0]</string>
+	<string id="m_ac_6">初训家：</string>
+	<string id="m_ac_7">等级：</string>
+	<string id="m_ac_8">属性：</string>
+	<string id="m_ac_9">性别：</string>
+	<string id="m_ac_10">性格：</string>
+	<string id="m_ac_11">[YYYY/MM/DD　hh:mm]</string>
+	<string id="m_ac_12">做过的事：</string>
+	<string id="m_ac_13">申请成为梦境好友</string>
+	<string id="m_ac_14">浇水</string>
+	<string id="m_ac_15">交换</string>
+	<string id="m_ac_16">前往这只宝可梦的家园</string>
+	<string id="m_ac_17">关闭</string>
+</data>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="WIN_TITLE_TITLE">吹蜡烛</string>
+	<string id="WIN_TITLE_DESC1">和{BUDDY_NAME}轮流
+吹灭蜡烛吧。
+吹灭最后一支就输了哦！</string>
+	<string id="WIN_TITLE_BTN1">开始</string>
+	<string id="WIN_TITLE_BTN2">玩法说明</string>
+	
+	<string id="WIN_HTP_TITLE">玩法说明</string>
+	<string id="WIN_HTP_DESC1">和遇到的宝可梦一起试试胆量吧！
+到房间深处，
+把蜡烛的火焰吹灭吧。
+
+横向相连的火焰，一次吹灭几个都可以。
+
+为了不在漆黑的房间里受到惊吓，
+可别亲自吹灭最后一簇火焰哦。</string>
+	<string id="WIN_HTP_DESC2">看到“轮到你了！”
+的提示时，
+就吹灭火焰吧。</string>
+	<string id="WIN_HTP_DESC3">时间用完前，想玩多少次都可以。</string>
+	<string id="WIN_HTP_DESC4">横向相连的火焰可以一起吹灭。
+不能跳过已经熄灭的火焰。
+吹灭最后一簇火焰就输了！</string>
+	<string id="WIN_HTP_BTN1">返回</string>
+
+	<string id="INFO_TURN_PLAYER">轮到你了！</string>
+	<string id="INFO_TURN_CPU">（轮到对方）</string>
+	<string id="INFO_ICON_CPU">{BUDDY_NAME}</string>
+	<string id="INFO_ICON_PLAYER">你</string>
+		
+	<string id="WIN_RESULT_TITLE">成绩</string>
+	
+	<string id="WIN_RESULT_WIN_LABEL">获胜次数</string>
+	<string id="WIN_RESULT_BRIGHT_LABEL">明亮的火焰</string>
+	<string id="WIN_RESULT_DARK_LABEL">暗淡的火焰</string>
+	<string id="WIN_RESULT_TOTAL_LABEL">合计</string>
+	
+	<string id="WIN_RESULT_WIN_NUM">{NUM}</string>
+	<string id="WIN_RESULT_BRIGHT_NUM">{NUM}</string>
+	<string id="WIN_RESULT_DARK_NUM">{NUM}</string>
+	<string id="WIN_RESULT_TOTAL_NUM">{NUM}</string>
+	
+	<string id="WIN_RESULT_WIN_UNIT">次</string>
+	<string id="WIN_RESULT_BRIGHT_UNIT">支</string>
+	<string id="WIN_RESULT_DARK_UNIT">支</string>
+	
+	<string id="WIN_RESULT_TITLE_SCORE">成绩</string>
+	<string id="WIN_RESULT_WIN_SCORE">{NUM}</string>
+	<string id="WIN_RESULT_BRIGHT_SCORE">{NUM}</string>
+	<string id="WIN_RESULT_DARK_SCORE">{NUM}</string>
+	<string id="WIN_RESULT_TOTAL_SCORE">{NUM}</string>
+	
+	<string id="WIN_RESULT_CANDLE_LABEL"> </string>
+	<string id="WIN_RESULT_CANDLE_NUM">{NUM}</string>
+	<string id="WIN_RESULT_CANDLE_UNIT">支</string>
+	<string id="WIN_RESULT_CANDLE_SCORE">{NUM}</string>
+	
+	<string id="WIN_RESULT_BTN1">关闭</string>
+	
+	<string id="HINT_01">点击要吹灭的火焰。
+横向相连的火焰，选几个都可以。</string>
+
+	<string id="HINT_02">横向相连的火焰，选几个都可以。
+选好后，请点击“吹灭”按钮。</string>
+
+	<string id="HINT_03">提示：试着选择发光的火焰吧。
+选好后，请点击“吹灭”按钮。</string>
+
+	<string id="HINT_04">只剩一簇火焰了！
+看来只能把它吹灭了。</string>
+
+	<string id="HINT_05">吹灭明亮的火焰可以加分哦。</string>
+	
+	<string id="HINT_06">吹灭暗淡的火焰会扣分哦。</string>
+	
+	<string id="HINT_07">大火焰吹一次会变成普通的火焰。
+要吹两次才能吹灭哦。</string>
+
+	<string id="BTN_BLOWOUT">吹灭</string>
+	<string id="BTN_QUIT">退出游戏</string>
+	<string id="WIN_QUIT_DESC1">要退出这个游戏吗？
+如果退出，
+就无法和{BUDDY_NAME}
+成为好朋友了。</string>
+	<string id="WIN_QUIT_BTN1">是</string>
+	<string id="WIN_QUIT_BTN2">否</string>
+	
+	<string id="GAME_WIN">WIN</string>
+	<string id="GAME_LOSE">LOSE</string>
+	<string id="GAME_TIMEUP">时间到！</string>
+</data>

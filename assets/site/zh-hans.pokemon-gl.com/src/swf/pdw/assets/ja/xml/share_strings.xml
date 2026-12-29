@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+
+	<string id="s_aj_3">放入宝箱</string>
+	<string id="s_aj_4">更换</string>
+	<string id="s_an_4">查看记录</string>
+	<string id="fs_ab_3">交换</string>
+
+	<string id="s_aa_1">[arg0]的分享架</string>
+
+	<string id="s_ad_1">把[arg0]
+放到了分享架上。</string>
+
+	<string id="s_af_1">把[arg0]
+放回了宝箱。</string>
+
+	<string id="s_ag_1">用[arg0]换到了
+[arg1]。</string>
+	<string id="s_ml_1">把[arg0]换成了
+[arg1]。</string>
+
+	<string id="s_ag_3">昵称：</string>
+	<string id="s_ag_4">PGL昵称：</string>
+
+	<string id="s_ac_1">要放到分享架上吗？</string>
+	<string id="s_al_1">要换成这件道具吗？</string>
+	<string id="fs_ad_1">要交换这件道具吗？</string>
+	
+	<string id="s_ai_2">可以在这里放置道具。</string>
+	<string id="s_ap_1">你已经有
+[arg0]了。</string>
+	<string id="s_ap_2">无法交换自己已经拥有的道具。</string>
+	<string id="s_ao_1">这是你自己拿来交换的道具。
+等其他人来
+交换吧。</string>
+	<string id="s_aq_1">s_aq_1</string>
+	<string id="s_aq_2">在宝可梦全球连接绑定游戏同步ID后，就能通过分享架与其他玩家交换道具。</string>
+
+	<string id="fs_ad_6">一旦放到分享架上，就无法再放回自己的宝箱。</string>
+
+	<string id="s_aq_3">你正在游玩体验版。</string>
+	<string id="s_aq_4">体验版无法使用分享架。</string>
+</data>

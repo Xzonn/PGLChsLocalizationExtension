@@ -1,0 +1,376 @@
+#header {
+  --tab-bg: #fff;
+  --tab-fg: #000;
+  --current-bg: #32320a;
+  --current-fg: #fff;
+}
+.logged-in-black #header {
+  --tab-bg: #000;
+  --tab-fg: #fff;
+  --current-bg: #fff;
+  --current-fg: #000;
+}
+.logged-in-white #header {
+  --current-bg: #000;
+}
+.logged-in-black2 #header {
+  --tab-bg: #006ed2;
+  --tab-fg: #fff;
+  --current-bg: #fff;
+  --current-fg: #006ed2;
+}
+.logged-in-white2 #header {
+  --tab-bg: #d7000f;
+  --tab-fg: #fff;
+  --current-bg: #000;
+}
+#head-menu li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  isolation: isolate;
+  text-indent: 0;
+  box-sizing: border-box;
+  padding-bottom: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--tab-fg);
+  text-decoration: none;
+}
+#head-menu li a::before {
+  content: "";
+  position: absolute;
+  inset: 18px 3px 20px 2px;
+  background: var(--tab-bg);
+  z-index: -1;
+}
+#head-menu li:not(.selected) a:hover {
+  padding: 14px 0 0;
+}
+#head-menu li:not(.selected) a:hover::before {
+  transform: translateY(10px);
+}
+#head-menu li.selected a {
+  color: var(--current-fg);
+}
+#head-menu li.selected a::before {
+  background: var(--current-bg);
+}
+#header #logo a,
+#login-control h1 {
+  position: relative;
+}
+#header #logo a::after,
+#login-control h1::after {
+  position: absolute;
+  content: "宝可梦全球连接";
+  left: 50%;
+  top: 64px;
+  transform: translateX(-50%);
+  width: 106px;
+  font:
+    bold 9px/10px MiSans,
+    sans-serif;
+  background: #103562;
+  color: #ffcb24;
+  text-indent: 0;
+  text-align: center;
+}
+#login-control h1::after {
+  left: 33px;
+  transform: none;
+  top: 96px;
+  width: 142px;
+  font-size: 11px;
+  line-height: 13px;
+}
+#header-logout a,
+#header-rom-change a,
+#right-buttons .login-menu-logout a {
+  position: relative;
+  font-size: 12px;
+  text-decoration: none;
+  text-align: center;
+}
+#header-logout a::after,
+#header-rom-change a::after,
+#header-back-to-top a::after,
+#right-buttons .login-menu-logout a::after {
+  content: "退出登录";
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  bottom: 17px;
+  line-height: 27px;
+  text-indent: 0;
+  background: #a3a3a3;
+  color: #000;
+  font-weight: bold;
+}
+#header-rom-change a::after {
+  content: "绑定游戏";
+  background: #717171;
+  color: #fff;
+}
+#header-rom-change a[href*="change-rom"]::after {
+  content: "切换游戏";
+  background: #a3a3a3;
+  color: #000;
+}
+#header-back-to-top a::after {
+  content: "返回首页";
+  font-size: 12px;
+  text-align: center;
+  color: #fff;
+  background: #000;
+  bottom: 6px;
+}
+#right-buttons .login-menu-logout a::after {
+  background: #949494;
+  bottom: 17px;
+  line-height: 23px;
+}
+#login-control
+  :is(
+    .login-menu-profile,
+    .login-menu-mailer,
+    .login-menu-customize,
+    .member-info-rom-register,
+    .member-info-rom-change,
+    .member-info-pdw-wakeup
+  ) {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  text-indent: 0;
+  text-align: center;
+  padding-left: 46px;
+  font-size: 13px;
+  line-height: 35px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+}
+#login-control
+  :is(
+    .login-menu-profile,
+    .login-menu-mailer,
+    .login-menu-customize,
+    .member-info-rom-register,
+    .member-info-rom-change,
+    .member-info-pdw-wakeup
+  )::before {
+  content: "";
+  background: inherit;
+  background-position-x: -50px;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 48px;
+  width: 1px;
+  transform-origin: left;
+  transform: scaleX(154);
+  z-index: -1;
+}
+:is(.trial, .logged-in-black, .logged-in-white)
+  #login-control
+  :is(
+    .login-menu-profile,
+    .login-menu-mailer,
+    .login-menu-customize,
+    .member-info-rom-change,
+    .member-info-pdw-wakeup
+  ) {
+  color: #151515;
+}
+#login-control a.disabled {
+  color: #888;
+}
+#login-control .member-info-rom-register::after {
+  content: "绑定游戏";
+}
+#login-control .member-info-rom-change::after {
+  content: "切换游戏";
+}
+.trial #login-control .member-info-rom-image {
+  background: none;
+  text-align: center;
+  line-height: 75px;
+  font-size: 19px;
+  color: #f8faff;
+  text-shadow: 0 1px 3px #1856a1;
+  font-weight: bold;
+}
+.trial #login-control .member-info-rom-image::after {
+  content: "宝可梦全球连接体验版";
+}
+#information li :is(#pdw, #wifi, #campaign, #report-link) h2 {
+  position: absolute;
+  text-indent: 0;
+  text-align: center;
+  font-weight: bold;
+  box-sizing: border-box;
+  height: auto;
+  color: #fff;
+}
+#information li #pdw h2 {
+  left: 47px;
+  right: 47px;
+  top: 58px;
+  background: #a4148d;
+  font-size: 11px;
+  line-height: 14px;
+  border-radius: 7px;
+}
+#information li #wifi h2 {
+  left: 38px;
+  right: 38px;
+  top: 50px;
+  background: #07273c;
+  color: #ffe366;
+  font-size: 23px;
+  line-height: 32px;
+  border-radius: 13px;
+}
+#information li #campaign h2 {
+  left: 31px;
+  right: 31px;
+  top: 66px;
+  background: #fff3bd;
+  color: #a01612;
+  font-size: 21px;
+  line-height: 32px;
+  border-radius: 16px;
+}
+#information li #report-link h2 {
+  left: 70px;
+  right: 31px;
+  top: 103px;
+  background: #0b0b0b;
+  font-size: 18px;
+  line-height: 25px;
+}
+#profile {
+  --menu-bg: #dcdcbe;
+  --menu-fg: #000;
+  --selected: #777738;
+}
+.logged-in-black #profile {
+  --menu-bg: #000;
+  --menu-fg: #fff;
+  --selected: #000;
+}
+.logged-in-white #profile {
+  --menu-bg: #dcdcdc;
+  --selected: #000;
+}
+.logged-in-black2 #profile {
+  --menu-bg: #006ed2;
+  --menu-fg: #fff;
+  --selected: #006ed2;
+}
+.logged-in-white2 #profile {
+  --menu-bg: #d7000f;
+  --menu-fg: #fff;
+  --selected: #d7000f;
+}
+#profile :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select) {
+  position: relative;
+  isolation: isolate;
+  color: var(--menu-fg);
+  text-indent: 0;
+  text-align: center;
+  line-height: 74px;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+}
+#profile :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select)::before {
+  content: "";
+  position: absolute;
+  inset: 21px 3px auto;
+  height: 31px;
+  background: var(--menu-bg);
+  z-index: -1;
+}
+#profile :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select):not(.selected):hover {
+  line-height: 94px;
+}
+#profile
+  :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select):not(.selected):hover::before {
+  top: 31px;
+}
+#profile :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select).selected {
+  color: var(--selected);
+}
+#profile :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select).selected::before {
+  background: #fff;
+}
+#profile #side #login-user #avatar-change-button,
+#profile #side .side-button,
+#profile #pdw-wakeup a,
+.dialog-buttons
+  :is(
+    .dialog-buttons-register,
+    .dialog-buttons-back,
+    .dialog-buttons-cancel,
+    .dialog-buttons-close,
+    .dialog-buttons-wakeup,
+    .dialog-buttons-details
+  ) {
+  box-sizing: border-box;
+  border: 1px solid #999;
+  border-radius: 3px;
+  color: #111;
+  text-align: center;
+  text-indent: 0;
+  font-size: 12px;
+  line-height: 28px;
+  font-weight: bold;
+  background: linear-gradient(#c9c9c9, #a5a5a5);
+  text-decoration: none;
+  vertical-align: top;
+}
+#profile #side #login-user #avatar-change-button,
+#profile #pdw-wakeup a {
+  line-height: 18px;
+}
+#profile #pdw-wakeup a.show-wakeup-disabled {
+  color: #777;
+}
+#profile #side #login-user #avatar-change-button:hover,
+#profile #side .side-button:hover,
+#profile #pdw-wakeup a:hover,
+.dialog-buttons
+  :is(
+    .dialog-buttons-register,
+    .dialog-buttons-back,
+    .dialog-buttons-cancel,
+    .dialog-buttons-close,
+    .dialog-buttons-wakeup,
+    .dialog-buttons-details
+  ):hover {
+  background: linear-gradient(#a5a5a5, #c9c9c9);
+}
+.dialog-buttons-register:empty::after {
+  content: "登记";
+}
+#dialog-gsidc .dialog-buttons-register:empty::after {
+  content: "绑定";
+}
+.dialog-buttons-back:empty::after {
+  content: "返回";
+}
+.dialog-buttons-cancel:empty::after {
+  content: "取消";
+}
+.dialog-buttons-close:empty::after {
+  content: "关闭";
+}
+.dialog-buttons-wakeup:empty::after {
+  content: "唤醒宝可梦";
+}
+.dialog-buttons-details:empty::after {
+  content: "查看详情";
+}

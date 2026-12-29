@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+
+	<string id="p_aa_1">友好板</string>
+
+	<string id="p_aa_6">要带走的宝可梦</string>
+	<string id="p_aa_5">已带走的宝可梦</string>
+
+	<string id="p_ah_1">还没有成为伙伴的宝可梦。</string>
+	<string id="p_ai_1">还没有送到连入的宝可梦。</string>
+	<string id="p_aj_1">未能送出成为伙伴的宝可梦。</string>
+	<string id="p_aj_2">保存选择失败。</string>
+	<string id="p_aj_7">p_aj_7</string>
+	<string id="p_aj_5">读取“要带走的宝可梦”列表失败。</string>
+	<string id="p_aj_6">读取已送出的宝可梦列表失败。</string>
+
+	<string id="p_aa_4">想带走的宝可梦
+[arg0]/10只</string>
+
+	<string id="p_ab_5">返回</string>
+	<string id="p_ag_1">查看详情</string>
+	<string id="p_af_1">带走这只宝可梦</string>
+
+	<string id="p_ab_1">宝可梦：</string>
+	<string id="p_ab_2">特性：</string>
+	<string id="p_ab_6">属性：</string>
+	<string id="p_ab_3">性别：</string>
+	<string id="p_ab_4">已学会的
+招式：</string>
+
+	<string id="p_aj_4">p_aj_4</string>
+</data>

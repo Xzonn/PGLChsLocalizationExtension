@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	
+	<string id="h_ca_1">[PGLニックネーム]的家园</string>
+	<string id="h_ca_2">脚印地垫</string>
+	<string id="h_ca_5">田地</string>
+	<string id="h_ca_6">分享架</string>
+	<string id="h_ca_7">进入房间</string>
+	<string id="h_ca_8">查看脚印地垫</string>
+	
+	<string id="h_ha_1">家园</string>
+	<string id="h_ha_2">梦境之桥</string>
+	<string id="fr_aa_1">申请成为梦境好友</string>
+	<string id="fr_aa_2">已申请成为梦境好友</string>
+	<string id="fr_aa_3">成为梦境好友</string>
+	<string id="fr_aa_4">进入房间</string>
+	<string id="fr_aa_5">返回自己的家园</string>
+	<string id="fr_aa_6">查看梦境好友地图</string>
+	<string id="fr_aa_7">屏蔽</string>
+	
+	<string id="bl_a_1">bl_a_1</string>
+	<string id="bl_a_2">bl_a_2</string>
+	<string id="bl_a_3">bl_a_3</string>
+	<string id="bl_a_4">bl_a_4</string>
+	<string id="bl_a_5">bl_a_5</string>
+	<string id="bl_a_6">bl_a_6</string>
+	<string id="bl_a_7">bl_a_7</string>
+	<string id="bl_a_8">bl_a_8</string>
+	<string id="bl_a_9">bl_a_9</string>
+	<string id="bl_a_11">bl_a_11</string>
+	<string id="bl_a_12">bl_a_12</string>
+	
+	<string id="bl_b_1">bl_b_1</string>
+	<string id="bl_b_2">bl_b_2</string>
+	<string id="bl_b_3">bl_b_3</string>
+	
+	<string id="f_ab_1">要申请成为梦境好友吗？</string>
+	<string id="f_ab_2">宝可梦的昵称：</string>
+	<string id="f_ab_3">PGL昵称：</string>
+	<string id="f_ab_4">[arg0]</string>
+	<string id="f_ab_5">初训家：</string>
+	<string id="f_ab_6">等级：</string>
+	<string id="f_ab_7">属性：</string>
+	<string id="f_ab_8">性别：</string>
+	<string id="f_ab_9">性格：</string>
+	
+	
+	<string id="f_ab_12">再想一想</string>
+	<string id="f_ab_13">申请成为梦境好友</string>
+	
+	<string id="f_ac_1">已申请成为梦境好友。</string>
+	<string id="f_ac_2">OK</string>
+	<string id="f_ac_3">成为梦境好友后，你会收到通知。</string>
+	
+	<string id="f_ag_1">要成为梦境好友吗？</string>
+	<string id="f_ag_2">宝可梦的昵称：</string>
+	<string id="f_ag_3">PGL昵称：</string>
+	<string id="f_ag_4">[arg0]</string>
+	<string id="f_ag_5">初训家：</string>
+	<string id="f_ag_6">等级：</string>
+	<string id="f_ag_7">属性：</string>
+	<string id="f_ag_8">性别：</string>
+	<string id="f_ag_9">性格：</string>
+	
+	
+	<string id="f_ag_12">成为梦境好友</string>
+	<string id="f_ag_13">暂时搁置</string>
+	
+	<string id="f_ah_1">你们成为了梦境好友。</string>
+	<string id="f_ah_2">OK</string>
+	
+	<string id="h_ee_1">宝可梦的昵称：</string>
+	<string id="h_ee_2">PGL昵称：</string>
+	<string id="h_ee_3">宝可梦：</string>
+	<string id="h_ee_4">初训家：</string>
+	<string id="h_ee_5">等级：</string>
+	<string id="h_ee_6">属性：</string>
+	<string id="h_ee_7">性别：</string>
+	<string id="h_ee_8">性格：</string>
+	<string id="h_ee_9">捕捉用的球：</string>
+</data>

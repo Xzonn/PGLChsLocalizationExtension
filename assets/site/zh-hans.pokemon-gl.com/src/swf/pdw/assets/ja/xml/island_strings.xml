@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="y_aa_3">梦境岛　“小小的森林”</string>
+	<string id="y_za_1">到达了梦境岛。决定前往“小小的森林”。</string>
+
+	<string id="y_aa_4">梦境岛　“闪耀的大海”</string>
+	<string id="y_zb_2">到达了梦境岛。决定前往“闪耀的大海”。</string>
+
+	<string id="y_aa_5">梦境岛　“辽阔的天空”</string>
+	<string id="y_zc_3">到达了梦境岛。决定前往“辽阔的天空”。</string>
+
+
+
+	<string id="y_ad_10">[ポケモン名]好像正在寻找迷路的宝可梦。</string>
+	<string id="y_ad_11">要和[ポケモン名]一起寻找迷路的宝可梦吗？</string>
+	<string id="y_ag_5">没能找到迷路的宝可梦。</string>
+	<string id="y_ag_6">放弃寻找迷路的宝可梦了。</string>
+
+	<string id="y_ad_2">[ポケモン名]好像肚子饿了。</string>
+	<string id="y_ad_4">要和[ポケモン名]一起做冰淇淋吗？</string>
+	<string id="y_ag_1">制作冰淇淋失败了。</string>
+	<string id="y_ag_2">放弃制作冰淇淋了。</string>
+
+	<string id="y_ad_7">[ポケモン名]好像想在天空中飞翔。</string>
+	<string id="y_ad_8">要和[ポケモン名]一起参加飞行比赛吗？</string>
+	<string id="y_ag_3">没能在飞行比赛中到达终点。</string>
+	<string id="y_ag_4">退出了飞行比赛。</string>
+
+	<string id="y_ad_13">[ポケモン名]好像想在吼鲸王的背上玩。</string>
+	<string id="y_ad_14">要和[ポケモン名]一起去找吼鲸王玩吗？</string>
+	<string id="y_ag_7">没能在吼鲸王的背上玩个痛快。</string>
+	<string id="y_ag_8">结束了在吼鲸王背上的游戏。</string>
+
+
+	<string id="y_af_2">宝可梦</string>
+	<string id="y_af_3">特性：</string>
+	<string id="y_af_4">属性：</string>
+	<string id="y_af_5">性别：</string>
+	<string id="y_af_6">已学会的招式：</string>
+
+	<string id="b_ae_3">是</string>
+	<string id="b_ae_4">否</string>
+
+	<string id="y_aa_6">返回自己的家园</string>
+	<string id="y_aa_1">梦境之树距离表</string>
+	<string id="y_aa_2">距离梦境之树
+还有[画面数]步</string>
+
+	<string id="y_ai_1">找到了[道具名]</string>
+	<string id="y_ah_1">[ポケモン名]不见了……</string>
+	<string id="y_aj_1">把[道具名]放进了宝箱</string>
+	<string id="y_ag_9">[ポケモン名]好像很失望。</string>
+	<string id="y_af_7">[ポケモン名]好像很高兴！</string>
+	<string id="y_ad_1">是[ポケモン名]！</string>
+	<string id="y_ad_3">需要[きのみの個数]个树果。</string>
+	<string id="y_af_1">和[ポケモン名]成为了好朋友。</string>
+
+	
+	<string id="y_al_1">处理数据时发生了错误。</string>
+	
+	
+	
+	
+	
+	
+	<string id="y_ag_12">试胆时被吓到了。</string>
+	<string id="y_ag_13">退出了吹蜡烛游戏。</string>
+	<string id="y_zc_4">到达了梦境岛。决定前往“古旧的洋馆”。</string>
+	<string id="y_zc_5">到达了梦境岛。决定前往“崎岖的山地”。</string>
+	<string id="y_aa_16">梦境岛　“古旧的洋馆”</string>
+	<string id="y_aa_17">梦境岛　“崎岖的山地”</string>
+	
+	<string id="y_ad_19">要和[ポケモン名]一起吹蜡烛吗？</string>
+	<string id="y_ad_20">[ポケモン名]好像想收集宝石。</string>
+	<string id="y_ad_21">要和[ポケモン名]一起收集宝石吗？</string>
+	<string id="y_ag_14">收集宝石失败了。</string>
+	<string id="y_ag_15">放弃收集宝石了。</string>
+	<string id="y_ad_18">[ポケモン名]好像想试试胆量。</string>
+</data>

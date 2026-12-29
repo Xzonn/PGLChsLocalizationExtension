@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="s_aa_2">返回自己的家园</string>
+	<string id="t_aa_1">梦境之树</string>
+	<string id="t_ai_1">向梦境之树许下了心愿。</string>
+	<string id="t_ai_3">关闭</string>
+	<string id="t_ap_1">还没有交到宝可梦朋友。</string>
+	<string id="t_ao_1">宝箱里没有树果。</string>
+	<string id="t_ah_1">要许愿和这只宝可梦成为伙伴吗？</string>
+	<string id="t_ag_2">宝可梦名字</string>
+	<string id="t_ag_3">特性</string>
+	<string id="t_ag_4">性别</string>
+	<string id="t_ag_5">已学会的招式</string>
+	<string id="t_ag_1">请选择你想结为伙伴的宝可梦。</string>
+	<string id="t_ag_7">t_ag_7</string>
+	<string id="t_ag_8">｛ポケモン名｝</string>
+	<string id="t_ag_9">t_ag_9</string>
+	<string id="t_ag_10">｛性格｝</string>
+	<string id="t_ag_6">这只宝可梦</string>
+
+	<string id="t_ac_1">宝可梦的昵称：</string>
+	<string id="t_ac_2">PGL昵称：</string>
+	<string id="t_ac_3">宝可梦：</string>
+	<string id="t_ac_4">初训家：</string>
+	<string id="t_ac_5">等级：</string>
+	<string id="t_ac_6">属性：</string>
+	<string id="t_ac_7">性别：</string>
+	<string id="t_ac_8">性格：</string>
+	<string id="t_ac_10">捕捉用的球：</string>
+	<string id="t_ad_1">要向梦境之树许愿吗？需要1个树果。</string>
+	<string id="t_af_2">要用这个树果吗？</string>
+	<string id="t_ai_2">[ポケモン名]成为了你的伙伴。
+请查看房间里的友好板。</string>
+	<string id="t_ao_2">许愿需要1个树果。</string>
+
+</data>

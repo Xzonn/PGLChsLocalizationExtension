@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="h_ee_10">图标说明</string>
+	<string id="h_ee_11">PGL昵称</string>
+	<string id="h_ee_12">宝可梦的昵称</string>
+	<string id="h_ee_13">训练家名字</string>
+	<string id="h_ee_14">训练家名字：</string>
+	<string id="h_ee_15">训练家名字：</string>
+	<string id="h_ee_16">训练家名字：</string>
+	<string id="h_ha_22">h_ha_22</string>
+	<string id="h_ha_3">一直存放在宝箱里的树果被运到了梦境之树。</string>
+	<string id="h_ha_4">h_ha_4</string>
+	<string id="h_ha_5">h_ha_5</string>
+	<string id="h_ha_6">h_ha_6</string>
+	<string id="h_ha_7">h_ha_7</string>
+	<string id="h_ha_8">h_ha_8</string>
+	<string id="h_ha_9">h_ha_9</string>
+	<string id="h_ha_10">h_ha_10</string>
+	<string id="h_ha_11">h_ha_11</string>
+	<string id="h_ha_12">h_ha_12</string>
+	<string id="h_ha_13">h_ha_13</string>
+	<string id="h_ha_14">h_ha_14</string>
+	<string id="h_ha_15">宝箱里的一部分树果
+被运到了梦境之树。</string>
+	<string id="h_ha_16">减少的树果已经换成了梦境点数。</string>
+	<string id="h_ha_17">新增的梦境点数：</string>
+	<string id="h_ha_18">树果名称</string>
+	<string id="h_ha_19">数量</string>
+	<string id="h_ha_20">※剩下的树果可以在房间里的“宝箱”中查看。</string>
+	<string id="h_ha_21">关闭</string>
+
+	<string id="y_aa_18">梦境岛　“冰凉洞穴”</string>
+	<string id="y_ad_22">[ポケモン名]好像想在冰面上玩。</string>
+	<string id="y_ad_23">要和[ポケモン名]一起在冰面上玩吗？</string>
+	<string id="y_ag_17">退出了接甜点游戏。</string>
+	<string id="y_zc_6">到达了梦境岛。决定前往“冰凉洞穴”。</string>
+
+	<string id="y_aa_19">梦境岛　“梦境公园”</string>
+	<string id="y_ad_24">[ポケモン名]好像想在湖上玩。</string>
+	<string id="y_ad_25">要和[ポケモン名]一起在湖上玩吗？</string>
+	<string id="y_ag_18">滑板游戏失败了。</string>
+	<string id="y_ag_19">退出了滑板游戏。</string>
+	<string id="y_zc_7">到达了梦境岛。决定前往“梦境公园”。</string>
+
+	<string id="y_ad_26">[ポケモン名]好像对宝箱很感兴趣。</string>
+	<string id="y_ad_27">要和[ポケモン名]一起打开宝箱吗？</string>
+	<string id="y_ad_28">开宝箱失败了。</string>
+	<string id="y_ad_29">退出了开宝箱游戏。</string>
+
+	<string id="y_ad_30">[ポケモン名]好像口渴了。</string>
+	<string id="y_ad_31">要和[ポケモン名]一起运送饮料吗？</string>
+	<string id="y_ad_32">运送饮料失败了。</string>
+	<string id="y_ad_33">退出了运送饮料游戏。</string>
+
+	<string id="Xz_be_5">对了，对了！
+有件很重要的事情忘记告诉你了。</string>
+	<string id="Xz_be_6"><![CDATA[要是一直不来“宝可梦梦境世界”玩，
+宝箱里的<span class='emphasis'>树果</span>就会变少哦。]]></string>
+	<string id="Xz_be_7">根据我的研究，好像有100天左右没来玩，
+树果就会变少。要注意哦！</string>
+	<string id="y_ag_16">接甜点失败了。</string>
+	<string id="b_ae_5">OK</string>
+	<string id="t_ao_3">没能许下心愿。
+你选中的宝可梦还没有成为伙伴。
+之后可以再次许愿，让它成为伙伴。
+先回家园吧。</string>
+	<string id="y_ad_34">查看游戏好友</string>
+	<string id="y_ad_35">游戏好友列表</string>
+	<string id="y_ad_36">按名字排序</string>
+	<string id="y_ad_37">按地区排序</string>
+	<string id="">?</string>
+	<string id="">?</string>
+	<string id="">?</string>
+	<string id="">?</string>
+</data>

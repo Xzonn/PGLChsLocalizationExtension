@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="c_bi_2">参加本次活动需要《宝可梦 黑２》的游戏同步ID。</string>
+	<string id="c_bi_3">参加本次活动需要《宝可梦 白２》的游戏同步ID。</string>
+	<string id="c_bi_4">参加本次活动需要《宝可梦 黑２》或《宝可梦 白２》的游戏同步ID。</string>
+	<string id="c_bi_5">参加本次活动需要《宝可梦 黑／白》或《宝可梦 黑２／白２》的游戏同步ID。</string>
+	<string id="c_bi_6">请选择宝可梦，然后点击[下一步]。</string>
+</data>

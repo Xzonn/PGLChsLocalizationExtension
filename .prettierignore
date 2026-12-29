@@ -1,0 +1,5 @@
+assets/site/
+dist/
+ffdec/
+*.json
+*.md

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="h_cb_1">返回自己的家园</string>
+	<string id="h_cb_2">梦境之桥</string>
+	<string id="h_cb_3">前往梦境岛</string>
+	<string id="h_cc_1">要前往梦境岛吗？</string>
+	<string id="h_cc_2">是</string>
+	<string id="h_cc_3">否</string>
+	<string id="h_cc_4">前往梦境岛</string>
+</data>

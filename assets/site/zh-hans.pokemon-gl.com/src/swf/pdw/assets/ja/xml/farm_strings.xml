@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+
+	<string id="k_ad_15">当前所在的田垄</string>
+	<string id="k_ad_2">正在使用的喷壶</string>
+
+	<string id="k_ad_1">[arg0]的田地</string>
+
+	<string id="k_afff_1">种下了[arg0]。</string>
+	<string id="k_aff_1">要种下这个树果吗？</string>
+
+	<string id="k_ag_2">这里种着[arg0]！</string>
+	<string id="k_ai_1">[arg0]发芽了！</string>
+	<string id="k_aj_1">[arg0]的树干长大了！</string>
+	<string id="k_ak_1">[arg0]开花了！</string>
+	<string id="k_al_1">[arg0]结果了！</string>
+	<string id="k_ada_1">松软的土壤</string>
+	<string id="k_ae_2">要把树果种在
+松软的土壤里吗？</string>
+	<string id="k_ag_1">查看详情</string>
+	<string id="k_aha_1">土壤好像已经
+足够湿润了！</string>
+
+	<string id="k_ama_1">采到了[arg0]。</string>
+	<string id="k_am_1">采到了[arg1]个[arg0]。</string>
+	<string id="k_am_3">把收获的树果放进了宝箱。</string>
+
+	<string id="k_ca_1">宝箱里没有树果。</string>
+	<string id="k_ca_2">可以在梦境岛找到树果，也可以在分享架上用道具交换树果。</string>
+
+	<string id="k_as_1">地鼠出现了。</string>
+	<string id="k_at_1">地鼠开始帮[arg0]耕地了。</string>
+	<string id="k_au_1">地鼠离开了。</string>
+	<string id="k_ar_1">田垄增加了。</string>
+	<string id="k_asa_1">多亏地鼠帮忙耕地，现在有[arg0]垄田了。</string>
+
+	<string id="k_ad_4">可以给树果浇水的普通喷壶。</string>
+	<string id="k_ad_14">k_ad_14</string>
+	<string id="k_ad_6">k_ad_6</string>
+	<string id="k_ad_10">k_ad_10</string>
+	<string id="k_ad_12">k_ad_12</string>
+	<string id="k_ad_8">k_ad_8</string>
+
+	<string id="k_ahb_1">喷壶里的水用完了。
+现在无法在其他玩家的
+田地里浇水。</string>
+	<string id="k_ahb_2">下次使用游戏同步后，
+就能再次浇水了。</string>
+	<string id="k_bb_1">本次浇水</string>
+	<string id="k_bb_2">次</string>
+</data>

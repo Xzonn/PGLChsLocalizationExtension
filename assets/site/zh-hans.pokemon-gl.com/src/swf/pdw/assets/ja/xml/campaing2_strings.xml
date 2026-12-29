@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="s_aa_3">返回特别家园</string>
+	<string id="h_ca_20">查看特别家园地图</string>
+	<string id="fr_aa_8">前往特别家园</string>
+	<string id="y_aa_8">返回特别家园</string>
+	<string id="h_ca_11">查看留言板</string>
+	<string id="h_ca_12">查看详情页</string>
+	<string id="sp2_pokemon_comment_01">是“宝可梦电影”中的扒手猫。它和泡沫栗鼠一起玩得很开心！</string>
+	<string id="sp2_pokemon_comment_02">是“宝可梦电影”中的泡沫栗鼠。它和扒手猫一起玩得很开心！</string>
+	<string id="sp2_pokemon_comment_03">是“宝可梦电影”中的象征鸟。</string>
+	<string id="sp2_pokemon_comment_04">是“宝可梦电影”中的四季鹿。它好像很在意布上的东西。</string>
+	<string id="sp2_pokemon_comment_05">是“宝可梦电影”中的滑滑小子。有客人来，它好像很开心！</string>
+	<string id="sp2_pokemon_comment_06">是“宝可梦电影”中的电飞鼠。它好像很在意身后的东西。</string>
+	<string id="h_da_5">前往特别家园</string>
+	<string id="h_da_7">特别家园地图</string>
+	<string id="dialog_36">关闭</string>
+
+	<string id="sp2_interior_1_doll">是“比克提尼玩偶”。暗号是“ポケモンえいが”！</string>
+
+	<string id="y_aa_10"/>
+	<string id="y_aa_11">到达了梦境岛。那边的是比克提尼吗？</string>
+	<string id="y_aa_12">[ポケモン名]好像对宝箱很感兴趣。</string>
+	<string id="y_aa_13">去帮帮[ポケモン名]吧！</string>
+	<string id="y_aa_14">开宝箱失败了。</string>
+	<string id="y_aa_15">退出了寻找宝箱的游戏。</string>
+
+	<string id="h_ca_21">观看预告片</string>
+	<string id="fr_aa_16">进去</string>
+
+</data>

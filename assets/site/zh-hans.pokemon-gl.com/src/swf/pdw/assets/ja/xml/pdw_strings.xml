@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	
+	
+	<string id="Xz_an_1">要暂停“宝可梦梦境世界”，
+前往“个人主页”吗？</string>
+	<string id="h_cc_2">是</string>
+	<string id="h_cc_3">否</string>
+	
+	<string id="h_ca_9">查看通知</string>
+	<string id="h_ca_10">退出宝可梦梦境世界</string>
+	
+	<string id="h_ee_1">宝可梦的昵称：</string>
+	<string id="h_ee_2">PGL昵称：</string>
+	<string id="h_ee_3">宝可梦：</string>
+	<string id="h_ee_4">初训家：</string>
+	<string id="h_ee_5">等级：</string>
+	<string id="h_ee_6">属性：</string>
+	<string id="h_ee_7">性别：</string>
+	<string id="h_ee_8">性格：</string>
+	<string id="h_ee_9">捕捉用的球：</string>
+	<string id="da_aa_1">即将退出宝可梦梦境世界。</string>
+	<string id="da_aa_2">准备唤醒宝可梦并退出</string>
+	<string id="da_aa_3">让宝可梦结束做梦，退出“宝可梦梦境世界”。之后就能在游戏中使用“游戏同步”唤醒它了。
+接下来，请确认要带走的宝可梦和要送到连入的道具。</string>
+	<string id="da_aa_4">让宝可梦继续做梦并退出</string>
+	<string id="da_aa_5">准备唤醒宝可梦并退出时</string>
+	<string id="da_aa_6">让宝可梦继续做梦并退出时</string>
+	
+	<string id="da_ab_1">如果只想暂时离开，或想让宝可梦继续做梦，下次接着玩，请选择这一项。</string>
+	<string id="da_ab_2">[！]如果已经向梦境之树许愿，和宝可梦成为了伙伴，继续游玩时就不会出现彩虹，也就无法前往梦境岛。</string>
+	<string id="da_ab_3">本次游玩没有时间限制。</string>
+	<string id="da_ab_4">继续游玩宝可梦梦境世界</string>
+	
+	<string id="da_ad_1">你在宝可梦梦境世界游玩的时间就要满1小时了。</string>
+	<string id="da_ad_2">请选择其中一个按钮，退出宝可梦梦境世界。</string>
+	<string id="da_ad_6">如果想让宝可梦继续做梦，下次接着玩，请选择这一项。</string>
+	
+	<string id="da_af_1">你已经在宝可梦梦境世界游玩了1小时。</string>
+	<string id="da_af_2">请选择其中一个按钮，退出宝可梦梦境世界。</string>
+	
+	
+	<string id="dc_aa_1">要带走的宝可梦</string>
+	<string id="dc_aa_2">在游戏中使用“游戏同步”唤醒宝可梦后，前往连入，就能在连入之森中遇见你带走的宝可梦。</string>
+	<string id="dc_aa_3">※如果还有其他想带走的宝可梦，请点击[返回]按钮，查看家园房间里的友好板。</string>
+	<string id="dc_aa_4">※向梦境之树许愿后，成为伙伴的宝可梦可能要过一会儿才会出现在友好板上。</string>
+	<string id="dc_aa_5">下一步</string>
+	<string id="dc_aa_6">返回</string>
+	
+	<string id="dc_ac_1">要送到连入的道具</string>
+	<string id="dc_ac_2">在游戏中使用“游戏同步”唤醒宝可梦后，前往连入，就能从连入之森入口处的少年那里，以“梦之碎片”的形式领取送到连入的道具。</string>
+	<string id="dc_ac_3">※如果想更改要传送的道具，请点击[返回]按钮，在家园房间里的宝箱中重新选择要送到连入的道具。</string>
+	<string id="dc_ac_4">退出宝可梦梦境世界</string>
+	
+	<string id="dc_ae_2">没有要带走的宝可梦。</string>
+	
+	<string id="dc_af_2">没有要送到连入的道具。</string>
+	
+	<string id="dialog_33">要退出宝可梦梦境世界吗？</string>
+	<string id="o_ak_1">在“宝可梦梦境世界”玩得开心吗？
+只要绑定《宝可梦 黑／白》或《宝可梦 黑２／白２》
+的游戏同步ID，就能把宝可梦和道具
+带回游戏里了。
+下次再来玩吧！
+</string>
+	<string id="o_ak_2">是</string>
+	<string id="o_ak_3">否</string>
+	
+	<string id="dialog_35">关闭</string>
+	
+	<string id="o_abb_1">已退出宝可梦梦境世界。
+现在可以在游戏中使用“游戏同步”唤醒宝可梦了。</string>
+	<string id="o_az_1">已退出宝可梦梦境世界。</string>
+	
+	<string id="lo_a_1">正在读取。</string>
+	
+	<string id="dialog_30">连接出现了问题。如果点击浏览器的刷新按钮后仍无法进入，请稍后再试。</string>
+	<string id="dialog_31">刷新页面</string>
+	<string id="new_home_3">目前没有通知。</string>
+	<string id="de_ad_1">你已经在宝可梦梦境世界
+游玩了1小时。</string>
+	<string id="de_ad_2">请退出宝可梦梦境世界。</string>
+	<string id="de_ad_3">在“宝可梦梦境世界”玩得开心吗？
+只要绑定《宝可梦 黑／白》或《宝可梦 黑２／白２》的游戏同步ID，就能把宝可梦和道具带回游戏里了。下次再来玩吧！
+</string>
+	<string id="de_ad_4">退出宝可梦梦境世界</string>
+	<string id="de_af_1">你在宝可梦梦境世界游玩的时间就要满1小时了。</string>
+	<string id="de_af_2">请退出宝可梦梦境世界。</string>
+	<string id="de_af_3">在“宝可梦梦境世界”玩得开心吗？
+只要绑定《宝可梦 黑／白》或《宝可梦 黑２／白２》的游戏同步ID，就能把宝可梦和道具带回游戏里了。下次再来玩吧！
+</string>
+	<string id="de_af_4">退出宝可梦梦境世界</string>
+	<string id="de_af_5">继续游玩宝可梦梦境世界</string>
+	<string id="h_ca_13">目前没有特别家园</string>
+
+</data>

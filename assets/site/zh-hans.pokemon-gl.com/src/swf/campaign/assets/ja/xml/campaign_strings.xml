@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">	
+	<string id="c_ad_1">活动一览</string>
+	<string id="c_ad_2">日期</string>
+	<string id="c_ad_3">状态</string>
+	<string id="c_ad_4">标题</string>
+	<string id="c_ad_11">如何参加活动</string>
+	<string id="c_aa_1">查看详情</string>
+	<string id="c_aa_3">下一步</string>
+	<string id="c_aa_4">致参加活动的玩家</string>
+	<string id="c_bb_3">活动时间：[YYYY1]-[MM1]-[DD1] [hh1]:[mm1] - [YYYY2]-[MM2]-[DD2] [hh2]:[mm2]</string>
+	<string id="c_ba_1">参加活动需要“宝可梦发烧友俱乐部”的会员ID和密码。
+已持有宝可梦发烧友俱乐部会员ID的玩家，请从首页登录。</string>
+	<string id="c_ba_2">首次使用请点击此处</string>
+	<string id="c_ba_3">注册新会员</string>
+	<string id="c_bb_1">参加活动前，需要先在“宝可梦发烧友俱乐部”取得参加资格。
+请前往“宝可梦发烧友俱乐部”确认。</string>
+	<string id="c_bb_7">返回</string>
+	<string id="c_bd_1">本次活动即将开始。</string>
+	<string id="c_be_1">本次活动已经结束。</string>
+	<string id="c_bf_1">感谢你参加本次活动。</string>
+	<string id="c_bg_1">参加本次活动需要《宝可梦 黑》的游戏同步ID。</string>
+	<string id="c_bh_1">参加本次活动需要《宝可梦 白》的游戏同步ID。</string>
+	<string id="c_bi_1">参加本次活动需要《宝可梦 黑》或《宝可梦 白》的游戏同步ID。</string>
+	<string id="c_bj_1">友好板已满。
+请带宝可梦前往连入。</string>
+	<string id="c_bk_1">连入之森已满，无法带走更多宝可梦。
+请在连入之森与宝可梦相遇，投出精灵球，让宝可梦成为你的伙伴。</string>
+	<string id="c_bl_1">没有找到活动游戏。</string>
+</data>

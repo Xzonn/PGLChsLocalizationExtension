@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="b_af_1">已选好要送到连入的道具。</string>
+	<string id="b_af_2">请点击“退出宝可梦梦境世界”按钮，再到游戏中使用“游戏同步”唤醒宝可梦，就能从连入之森入口处的少年那里领取道具了。</string>
+	<string id="b_ai_1">已清空要送到连入的道具。</string>
+	<string id="b_ah_1">要清空送到连入的
+道具列表吗？</string>
+	<string id="b_ae_1">要把选中的道具送到连入吗？</string>
+	<string id="b_ae_2">b_ae_2</string>
+
+	<string id="b_ad_1">要送到连入的道具</string>
+	<string id="b_ad_2">道具名称</string>
+	<string id="b_ad_3">数量</string>
+	<string id="b_ad_4">树果名称</string>
+
+	<string id="b_aa_1">按日期排序</string>
+	<string id="b_aa_2">按名字排序</string>
+	<string id="b_aa_3">按种类排序</string>
+	<string id="b_aa_4">传送</string>
+
+	<string id="b_az_1">关闭</string>
+	<string id="b_ae_4">否</string>
+	<string id="b_ad_6">OK</string>
+	<string id="b_ad_7">取消</string>
+	<string id="b_ae_3">是</string>
+	<string id="b_ae_4">否</string>
+
+	<string id="k_af_1">持有的树果</string>
+	<string id="b_aa_6">宝箱</string>
+</data>

@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+
+	<string id="B_aa_1">USER</string>
+	<string id="B_aa_2">PGL昵称：[arg0]</string>
+	<string id="B_aa_3">训练家名字：[arg0]</string>
+	<string id="B_aa_4">[arg0]</string>
+	<string id="B_aa_5">积分：</string>
+	<string id="B_aa_6">排名：</string>
+	<string id="B_aa_7">查看这位玩家的对战成绩</string>
+	<string id="B_aa_8">你的对战成绩</string>
+	<string id="B_aa_9">单打对战</string>
+	<string id="B_aa_10">双打对战</string>
+	<string id="B_aa_11">三打对战</string>
+	<string id="B_aa_12">发射器对战</string>
+	<string id="B_aa_13">转盘对战</string>
+	<string id="B_aa_14">各对战规则排名</string>
+	<string id="B_aa_15">单打</string>
+	<string id="B_aa_16">双打</string>
+	<string id="B_aa_17">三打</string>
+	<string id="B_aa_18">发射器</string>
+	<string id="B_aa_19">转盘</string>
+	<string id="B_aa_20">第[arg0]名</string>
+	<string id="B_aa_21">各地区综合排名</string>
+	<string id="B_aa_22">[arg0]</string>
+	<string id="B_aa_23">查看详情</string>
+	<string id="B_aa_24">排名</string>
+	<string id="B_aa_25">Wi-Fi大赛</string>
+	<string id="B_aa_26">第[arg0]名</string>
+	<string id="B_aa_27">截至[YYYY.MM.DD]</string>
+	<string id="B_aa_28">VS</string>
+	<string id="B_aa_29">已报名</string>
+	<string id="B_aa_30">参赛中</string>
+	<string id="B_aa_31">综合排名TOP3</string>
+	<string id="B_aa_32">受理中</string>
+
+	
+	<string id="B_ab_1">BATTLE</string>
+
+	<string id="B_ac_1">WIN</string>
+	<string id="B_ac_2">LOSE</string>
+
+	<string id="B_ad_1">CONGRATULATIONS!! YOU ARE THE GBU SINGLE BATTLE WINNER!!</string>
+	<string id="B_ad_2">CONGRATULATIONS!! YOU ARE THE GBU DOUBLE BATTLE WINNER!!</string>
+	<string id="B_ad_3">CONGRATULATIONS!! YOU ARE THE GBU TRIPLE BATTLE WINNER!!</string>
+	<string id="B_ad_4">CONGRATULATIONS!! YOU ARE THE GBU SHOOTER BATTLE WINNER!!</string>
+	<string id="B_ad_5">CONGRATULATIONS!! YOU ARE THE GBU ROTATION BATTLE WINNER!!</string>
+	
+
+	<string id="B_ae_1">各对战规则的训练家排名</string>
+	<string id="B_ae_2">积分：</string>
+	<string id="B_ae_3">[YYYY-MM-DD hh:mm]</string>
+	<string id="B_ae_4">你的对战成绩</string>
+	<string id="B_ae_5">单打</string>
+	<string id="B_ae_6">双打</string>
+	<string id="B_ae_7">三打</string>
+	<string id="B_ae_8">发射器</string>
+	<string id="B_ae_9">转盘</string>
+	<string id="B_ae_10">各地区综合排名</string>
+	<string id="B_ae_11">排名：</string>
+	<string id="B_ae_12">[YYYY-MM-DD hh:mm]</string>
+	<string id="B_ae_13">[arg0]</string>
+	<string id="B_ae_14">第[arg0]名</string>
+	<string id="B_ae_15">关闭</string>
+	<string id="B_ae_16">[arg0]</string>
+	<string id="B_ae_17">单打对战</string>
+	<string id="B_ae_18">[arg0]</string>
+	<string id="B_ae_19">双打对战</string>
+	<string id="B_ae_20">[arg0]</string>
+	<string id="B_ae_21">三打对战</string>
+	<string id="B_ae_22">[arg0]</string>
+	<string id="B_ae_23">发射器对战</string>
+	<string id="B_ae_24">[arg0]</string>
+	<string id="B_ae_25">转盘对战</string>
+	<string id="B_ae_26">[arg0]</string>
+	<string id="B_ae_27">USER</string>
+	<string id="B_ae_29">训练家名字：[arg0]</string>
+	<string id="B_ae_30">[arg0]</string>
+	<string id="B_ae_31">积分</string>
+	<string id="B_ae_32">排名</string>
+	<string id="B_ae_33">[arg0]</string>
+	<string id="B_ae_34">第[arg0]名</string>
+	<string id="B_ae_35">对战对手</string>
+	<string id="B_ae_36">VS</string>
+	<string id="B_ae_37">WIN</string>
+	<string id="B_ae_38">LOSE</string>
+	<string id="B_ae_39">DRAW</string>
+	<string id="B_ae_40">目前没有对战成绩。</string>
+	<string id="B_ae_41">查看个人资料</string>
+	<string id="B_ae_42">大赛</string>
+
+	<string id="B_aea_1">[arg0]的对战成绩</string>
+
+	<string id="B_ag_1">排名</string>
+	<string id="B_ag_2">排名上次更新时间</string>
+	<string id="B_ag_3">[YYYY-MM-DD hh:mm]</string>
+	<string id="B_ag_4">对战规则</string>
+	<string id="B_ag_5">综合排名</string>
+	<string id="B_ag_6">单打对战</string>
+	<string id="B_ag_7">双打对战</string>
+	<string id="B_ag_8">三打对战</string>
+	<string id="B_ag_9">发射器对战</string>
+	<string id="B_ag_10">转盘对战</string>
+	<string id="B_ag_12">下一步</string>
+	<string id="B_ag_13">我的排名</string>
+	<string id="B_ag_14">PGL昵称：[arg0]</string>
+	<string id="B_ag_15">00000001</string>
+	<string id="B_ag_16">返回</string>
+
+	<string id="B_aj_1">PGL昵称</string>
+	<string id="B_aj_2">训练家名字</string>
+	<string id="B_aj_3">积分：</string>
+	<string id="B_aj_4">排名：</string>
+	<string id="B_aj_5">[arg0]</string>
+	<string id="B_aj_6">第[arg0]名</string>
+	<string id="B_aj_7">查看这位玩家的对战成绩</string>
+	<string id="B_aj_8">上一页</string>
+
+	<string id="B_ak_1">Wi-Fi大赛</string>
+	<string id="B_ak_2">正在举行的大赛</string>
+	<string id="B_ak_3">历届大赛</string>
+	<string id="B_ak_4">[YYYY-MM-DD hh:mm]</string>
+	<string id="B_ak_5">受理中</string>
+	<string id="B_ak_6">报名完成</string>
+	<string id="B_ak_7">报名结束</string>
+	<string id="B_ak_8">参赛中</string>
+	<string id="B_ak_9">取消参赛</string>
+
+	<string id="B_al_1">目前没有正在举行的大赛。</string>
+	<string id="B_al_2">查看历届大赛</string>
+	<string id="B_al_3">没有历届大赛的记录。</string>
+
+	<string id="B_am_1">报名参加本次大赛</string>
+	<string id="B_am_2">查看当前排名</string>
+
+	<string id="B_aq_1">[arg0]</string>
+	<string id="B_aq_2">排名</string>
+	<string id="B_aq_3">排名上次更新时间</string>
+	<string id="B_aq_4">[YYYY-MM-DD hh:mm]</string>
+	<string id="B_aq_5">大赛规则</string>
+	<string id="B_aq_6">[arg0]</string>
+
+	<string id="B_an_1">报名参加本次大赛</string>
+	<string id="B_an_2">查看详情</string>
+
+	<string id="B_as_1">要报名参加本次大赛吗？</string>
+	<string id="B_as_2">确认</string>
+
+	<string id="B_ap_1">大赛结束</string>
+	<string id="B_ap_2">已结束（参加过） </string>
+
+	<string id="B_ar_1">查看排名</string>
+	<string id="B_ac_3">DRAW</string>
+
+	<string id="B_at_1">按地区筛选</string>
+	<string id="B_at_2">显示全部</string>
+	<string id="B_at_3">确定</string>
+	<string id="B_at_4">[arg0]</string>
+	<string id="B_ag_17">按地区筛选</string>
+	<string id="B_ag_18">TOTAL</string>
+	<string id="B_ag_19">SINGLE BATTLE</string>
+	<string id="B_ag_20">DOUBLE BATTLE</string>
+	<string id="B_ag_21">TRIPLE BATTLE</string>
+	<string id="B_ag_22">SHOOTER BATTLE</string>
+	<string id="B_ag_23">ROTATION BATTLE</string>
+	<string id="B_new_1">查看并更新</string>
+	<string id="B_new_2">排名
+第[N]赛季</string>
+	<string id="B_new_3">第[N]赛季：[DATE_FROM] － [DATE_TO]</string>
+	<string id="B_new_4">查看排名的详细说明</string>
+	<string id="B_new_5">※对战结果和积分可能需要一段时间才能更新。</string>
+	<string id="B_new_6">第[N]赛季：[DATE_FROM] － [DATE_TO]</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	
+	
+	
+	
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	
+	
+	<string id="B_vs_3">公布排名</string>
+	<string id="B_vs_4">报名时间</string>
+	<string id="B_vs_5">大赛时间</string>
+	<string id="B_vs_6">大赛信息</string>
+	<string id="B_vs_7">重要事项及大赛规则</string>
+	<string id="B_vs_8">游戏设置与操作</string>
+	<string id="B_vs_9">前往报名</string>
+	
+	<string id="B_vs_11">我已同意重要事项及大赛规则</string>
+	<string id="B_vs_12">报名</string>
+	
+	<string id="B_vs_14">※这里会显示可以报名和已经报名的大赛。参加过对战的大赛在结束并公布排名后，仍会在这里显示一段时间。 </string>
+	<string id="B_vs_15">本次大赛的报名已经结束。</string>
+	
+	
+	<string id="B_vs_18">大赛已经结束，正在统计排名。请稍候，等待结果公布。</string>
+	<string id="B_vs_19">大赛已经结束。
+请点击“查看排名”确认你的名次。</string>
+	<string id="B_vs_20">你已取消参加本次大赛。
+如果参加过对战，你的成绩仍会计入排名。</string>
+	<string id="B_vs_21">大赛概要</string>
+	<string id="B_vs_22">举办时间</string>
+	<string id="B_vs_23">对战规则</string>
+	<string id="B_vs_24">参赛人数</string>
+	<string id="B_vs_25">历届大赛</string>
+	<string id="B_vs_26">查看排名</string>
+	<string id="B_new_7">[DATE_FROM] － [DATE_TO]</string>
+	<string id="B_new_8">历届排名</string>
+	<string id="B_new_9">最终排名</string>
+	<string id="B_new_10">第[N]赛季</string>
+	<string id="B_new_11">历届排名</string>
+	<string id="B_new_12">第[N]赛季</string>
+	<string id="B_new_13">第[N]赛季：[DATE_FROM] － [DATE_TO]</string>
+	<string id="B_new_28">有新的大赛</string>
+	<string id="B_new_30">大赛时间：</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="">第[N]赛季　</string>
+	<string id="B_vs_17">你正在参加本次大赛。可以在游戏中进行对战了。</string>
+</data>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+
+	<string id="i_aj_1">确定位置</string>
+	<string id="h_ea_1">布置房间</string>
+	<string id="h_ea_2">查看宝箱</string>
+	<string id="h_ea_3">查看梦境目录</string>
+	<string id="h_ea_4">查看友好板</string>
+	<string id="h_ea_5">到外面去</string>
+
+	<string id="h_ea_7">查看宝箱</string>
+	<string id="h_ea_6">查看梦境目录</string>
+	<string id="h_ea_8">查看友好板</string>
+	<string id="h_ea_9">到外面去</string>
+
+	<string id="i_an_1">收起来</string>
+	<string id="h_ea_10">看看旁边</string>
+	<string id="i_aj_3">这件装饰品无法移动。</string>
+
+	<string id="h_ea_11">[arg0]的房间</string>
+
+	<string id="i_aj_2">将装饰品移到旁边的画面</string>
+
+	<string id="s_ah_1">宝箱里没有道具。</string>
+	<string id="s_ah_2">可以在梦境岛找到道具。</string>
+
+	<string id="i_ae_1">要用树果换这件装饰品吗？</string>
+	<string id="i_bb_1">要领取这件装饰品吗？</string>
+	<string id="i_ae_6">[arg0]个</string>
+	<string id="i_ae_7">（持有[arg0]个）</string>
+
+	<string id="i_bc_1">换到了[arg0]。
+</string>
+	<string id="i_bca_2">点击梦境目录中的[交换]按钮即可更换。</string>
+	<string id="i_bc_2">可以从田地左上角的菜单更换喷壶。</string>
+
+	<string id="i_ba_1">要把[arg0]收起来吗？</string>
+	<string id="i_ah_1">已经把[arg0]收起来了。</string>
+	<string id="i_ah_3">点击梦境目录中的[放进房间]按钮，
+就能把它摆在你的房间里。</string>
+
+	<string id="i_am_1">房间里已经没有地方摆放装饰品了。</string>
+	<string id="i_am_2">请收起一些家具。</string>
+
+	<string id="i_bcc_1">要换成[arg0]吗？</string>
+	<string id="i_bcd_1">已经换成了[arg0]。</string>
+
+	<string id="i_ab_3">梦境目录</string>
+
+	<string id="i_ab_2">从梦境目录中选择装饰品</string>
+
+	<string id="i_ac_1">目录</string>
+	<string id="i_ad_8">目录</string>
+	<string id="i_ad_18">目录</string>
+
+	<string id="i_ad_4">i_ad_4</string>
+	<string id="i_ad_5">特色家具</string>
+	<string id="i_ad_6">新到</string>
+
+	<string id="i_ad_2">[arg0]　[arg1]个</string>
+	<string id="i_ad_16">不需要树果</string>
+
+	<string id="i_ad_10">树果不足</string>
+	<string id="i_ad_11">用树果交换</string>
+	<string id="i_ad_15">礼物</string>
+	<string id="i_az_1">可以使用</string>
+	<string id="i_ad_17">已摆放</string>
+	<string id="i_ad_12">放进房间</string>
+	<string id="i_ad_14">更换</string>
+	<string id="i_ad_13">收起来</string>
+
+	<string id="i_ada_1">宝箱</string>
+	<string id="i_ada_2">其他</string>
+	<string id="i_ada_3">友好板</string>
+
+</data>

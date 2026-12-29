@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="h_da_1">来自某地的
+[PGLニックネーム]</string>
+	<string id="h_da_2">查看梦境好友</string>
+	<string id="h_da_3">返回自己的家园</string>
+	<string id="h_da_4">[PGLニックネーム]的梦境好友地图</string>
+	
+	<string id="h_db_1">梦境好友列表</string>
+	<string id="h_db_2">按来访顺序</string>
+	<string id="h_db_3">按名字排序</string>
+	<string id="h_db_4">按地区排序</string>
+</data>

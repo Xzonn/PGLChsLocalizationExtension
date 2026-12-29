@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">	
+<string id="pg_adi_1">上次访问时间为[MM]月[DD]日[HH1]时。
+[HH2]小时后可以再次进入。</string>
+<string id="pg_adi_2">上次访问时间为[MM]月[DD]日[HH1]时。
+[HH2]分钟后可以再次进入。</string>
+<string id="pg_adi_3">上次访问时间为[MM]月[DD]日[HH1]时。
+再等不到1分钟就可以进入了。</string>
+<string id="pg_adi_4">如果访问人数过多，即使在开放时间内也可能无法进入。请稍后再试。</string>
+<string id="pg_adi_5">点击下方的“准备唤醒宝可梦”按钮，就可以在游戏中使用“游戏同步”，唤醒熟睡的宝可梦了。</string>
+<string id="pg_adi_6">关闭</string>
+<string id="pg_adi_7">准备唤醒宝可梦</string>
+<string id="pg_ade_1">宝可梦梦境世界目前十分拥挤。
+请稍后再试。
+
+《致体验版的玩家》
+宝可梦梦境世界体验版
+已经结束服务。
+您已无法使用
+宝可梦梦境世界。</string>
+<string id="pg_ade_2">请先在游戏中让宝可梦入睡，再登录“宝可梦全球连接”进入宝可梦梦境世界。
+</string>
+<string id="pg_ade_3">点击下方的“准备唤醒宝可梦”按钮，就可以在游戏中使用“游戏同步”，唤醒熟睡的宝可梦了。</string>
+<string id="pg_ade_4">关闭</string>
+<string id="pg_ade_5">准备唤醒宝可梦</string>
+<string id="pg_amh_1">欢迎来到宝可梦梦境世界！</string>
+<string id="pg_amh_2">本次游玩没有时间限制。</string>
+<string id="pg_amh_3">结束游玩时，请点击画面右上角的“退出宝可梦梦境世界”按钮，
+按照提示选择准备唤醒宝可梦，或让宝可梦继续做梦。</string>
+<string id="pg_amh_4">关闭</string>
+<string id="pg_amc_1">你还没有在游戏中接收上次要带走的宝可梦或要传送的道具。请点击下方的按钮，做好唤醒宝可梦的准备，然后在游戏中使用“游戏同步”唤醒宝可梦，再接收宝可梦和道具。</string>
+<string id="pg_amc_2">关闭</string>
+<string id="pg_amc_3">准备唤醒宝可梦</string>
+<string id="pg_amd_1">宝可梦好像还没有入睡。</string>
+<string id="pg_amd_3">如果还没有让宝可梦入睡，请在游戏中使用“游戏同步”，让宝可梦入睡。
+
+如果已通过“游戏同步”让宝可梦入睡，宝可梦可能要过一会儿才会在“宝可梦全球连接”中开始做梦。请稍后再试。
+
+如果已经做好唤醒宝可梦的准备并退出了宝可梦梦境世界，请在游戏中使用“游戏同步”唤醒宝可梦。</string>
+<string id="pg_amd_2">关闭</string>
+<string id="pg_ala_1">pg_ala_1</string>
+<string id="pg_ala_2">pg_ala_2</string>
+<string id="pg_alc_1">更新宝可梦梦境世界的游玩数据需要一些时间。请稍后再试。</string>
+<string id="pg_alc_2">关闭</string>
+<string id="pg_ald_1">更新登记信息需要一些时间。
+请等一会儿，
+然后再次访问。
+准备工作可能需要5分钟以上。</string>
+<string id="pg_ald_2">关闭</string>
+<string id="pg_alf_1">现在没有正在做梦的宝可梦。
+在游戏中使用“游戏同步”就能唤醒宝可梦。要在“宝可梦梦境世界”游玩，请在唤醒宝可梦之后，再次使用“游戏同步”让宝可梦入睡。</string>
+<string id="pg_alf_2">※每天只能通过“游戏同步”让宝可梦入睡1次。</string>
+<string id="pg_alf_3">关闭</string>
+<string id="pg_ale_1">现在没有正在做梦的宝可梦。
+请在游戏中使用“游戏同步”，让宝可梦入睡。</string>
+<string id="pg_ale_2">关闭</string>
+<string id="pg_alg_1">正在准备进入
+宝可梦梦境世界所需的数据。
+请等一会儿，
+然后再次访问。
+准备工作可能需要5分钟以上。</string>
+<string id="pg_alg_2">※通过“游戏同步”让宝可梦入睡后，宝可梦可能要过一会儿才会开始做梦。</string>
+<string id="pg_alg_3">关闭</string>
+	<string id="pg_amb_1">要使用这项功能，请先在“宝可梦全球连接”绑定游戏同步ID。</string>
+	<string id="pg_amb_2">在《宝可梦 黑／白》或《宝可梦 黑２／白２》中推进冒险，获得Ｃ装置后，触摸“Wi-Fi”中的“游戏同步”，或在标题菜单中选择“游戏同步设置”，就能取得游戏同步ID。取得后，可随时在标题菜单的“游戏同步设置”中查看。
+请先让宝可梦入睡，再前往“个人主页”中的“绑定游戏”，绑定游戏同步ID。</string>
+	<string id="pg_amb_3">关闭</string>
+	<string id="pg_amb_4">绑定</string>
+	<string id="pg_amk_1">已做好唤醒宝可梦的准备。</string>
+	<string id="pg_amk_2">在接下来的[MM1]分钟内再次进入宝可梦梦境世界，还能游玩[MM2]分钟。</string>
+	<string id="pg_amk_3">如果访问人数过多，即使在上述时间内也可能无法进入。
+如果没有在上述时间内进入，下次可以进入的时间为[arg0]小时后。</string>
+	<string id="pg_amk_4">关闭</string>
+</data>

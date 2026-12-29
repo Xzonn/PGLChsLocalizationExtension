@@ -1,0 +1,527 @@
+@import "../dist/pgl.css";
+
+#gus.en #gus-nav a {
+  text-decoration: none;
+
+  & .offscreen {
+    position: static;
+    margin: 0 2px;
+    height: 43px;
+    line-height: 44px;
+    text-align: center;
+    color: #e5e5e5;
+    font-size: 13px;
+    font-weight: bold;
+    text-shadow: 0 1px 2px black;
+    background:
+      repeating-linear-gradient(135deg, #0002 0 1px, transparent 1px 3px),
+      linear-gradient(#181818, #323232, #181818);
+  }
+
+  &:hover .offscreen {
+    margin-inline: 0;
+    padding-top: 6px;
+    height: 37px;
+    line-height: 34px;
+    color: white;
+    background-clip: content-box;
+  }
+
+  &:active .offscreen {
+    color: #999;
+  }
+}
+
+#header #logo a::after,
+#login-control h1::after,
+#header-logout a::after,
+#header-rom-change a::after,
+#header-back-to-top a::after,
+#right-buttons .login-menu-logout a::after,
+#login-control
+  :is(.member-info-rom-register, .member-info-rom-change, .member-info-rom-image)::after,
+.dialog-buttons :empty::after,
+.pgl-zh-submit::after,
+:is(#step1, #step2, #step3) a.buttons[aria-label]::after,
+#pdw-slept-types .pokemon-type::after {
+  font-family: MiSansPGL, sans-serif;
+}
+
+#footer-copy-row a[href="#pgl-zh-credits"] {
+  margin-left: 1em;
+  color: white;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+a[href="/thanks"] + a[href="#pgl-zh-credits"] {
+  color: inherit;
+}
+
+#pgl-zh-credits {
+  width: 400px;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: white;
+  color: #333;
+  box-shadow: 0 8px 16px #222;
+  text-align: left;
+
+  &::backdrop {
+    background: rgb(0 0 0 / 60%);
+  }
+
+  & .dialog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+    padding: 0 12px 0 20px;
+    background: #4d4d4d;
+    color: white;
+    font-size: 16px;
+    letter-spacing: 8px;
+  }
+
+  & button {
+    padding: 0;
+    cursor: pointer;
+  }
+
+  & .dialog-header button {
+    border: 0;
+    background: transparent;
+  }
+
+  & img {
+    display: block;
+  }
+
+  & .dialog-lead {
+    width: fit-content;
+    margin: 20px auto 0;
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  & p {
+    margin: 0;
+  }
+
+  & a {
+    color: #0079a5;
+    text-decoration: underline;
+  }
+
+  & a:hover {
+    color: #005475;
+  }
+
+  & .dialog-buttons {
+    padding: 20px 0;
+    text-align: center;
+  }
+
+  & .dialog-buttons-close {
+    width: 150px;
+    height: 30px;
+  }
+}
+
+.pgl-login-widget .pgl-heading {
+  line-height: 1.55;
+  text-align: left;
+}
+
+.pgl-login-widget .pgl-help-link a {
+  line-height: 1.75;
+}
+
+#supprot_gNavi > ul > li > a > img {
+  display: block;
+}
+
+#supprot_gNavi ul li.navi03 {
+  position: relative;
+
+  & ul {
+    display: none;
+    position: absolute;
+    top: 40px;
+    right: 0;
+    width: 170px;
+    border-inline: 1px solid #b0b0b0;
+    background: white;
+  }
+
+  & ul li {
+    width: 100%;
+    border-bottom: 1px solid #b0b0b0;
+  }
+
+  & ul li a {
+    padding: 10px 7px 7px 19px;
+    font-size: 1.2em;
+    color: #333;
+    background: none;
+  }
+
+  & ul li a:hover {
+    background: #5d5d5d;
+    color: #ccc;
+    text-decoration: underline;
+  }
+}
+
+.pgl-zh-submit {
+  display: block;
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.pgl-zh-submit > input[type="submit"] {
+  color: transparent !important;
+  text-shadow: none !important;
+}
+
+.pgl-zh-submit::after {
+  content: attr(data-label);
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  display: grid;
+  place-items: center;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+#login-control .member-info-rom .signup-prompt {
+  line-height: 1.5;
+}
+
+.trial #login-control .member-info-rom-register {
+  color: #151515;
+}
+
+#head-menu li a,
+#information .content-link h2,
+#profile .tab-link {
+  white-space: nowrap;
+}
+
+#information .content-link .caption {
+  inset-inline: 34px;
+  font-size: 11px !important;
+  line-height: 1.25 !important;
+  letter-spacing: normal !important;
+  text-wrap: balance;
+}
+
+#information .content-link .caption span {
+  display: inline !important;
+  white-space: normal !important;
+}
+
+#information li #wifi h2 {
+  left: 13px;
+  right: 13px;
+  font-size: 20px;
+}
+
+#information li #report-link h2 {
+  top: 58px;
+  left: 26px;
+  right: 26px;
+  line-height: 52px;
+  color: #ff3737;
+  font-size: 26px;
+  border-radius: 12px;
+}
+
+#step3-3 .for-level-0 p,
+#step3-3 .for-level-2 p {
+  white-space: pre-line;
+}
+
+#dialog-revival .disclosure-label,
+#profile .dialog-header {
+  white-space: normal;
+}
+
+#profile :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select)::before {
+  top: 5px;
+  height: 60px;
+  clip-path: polygon(0 20px, 100% 0, 100% 40px, 0 100%);
+}
+
+#profile
+  :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select):not(.selected):hover::before {
+  top: 15px;
+}
+
+.pokemon-type-normal {
+  --type: "一般";
+}
+.pokemon-type-fire {
+  --type: "火";
+}
+.pokemon-type-water {
+  --type: "水";
+}
+.pokemon-type-electric {
+  --type: "电";
+}
+.pokemon-type-grass {
+  --type: "草";
+}
+.pokemon-type-ice {
+  --type: "冰";
+}
+.pokemon-type-fighting {
+  --type: "格斗";
+}
+.pokemon-type-poison {
+  --type: "毒";
+}
+.pokemon-type-ground {
+  --type: "地面";
+}
+.pokemon-type-flying {
+  --type: "飞行";
+}
+.pokemon-type-psychic {
+  --type: "超能力";
+}
+.pokemon-type-bug {
+  --type: "虫";
+}
+.pokemon-type-rock {
+  --type: "岩石";
+}
+.pokemon-type-ghost {
+  --type: "幽灵";
+}
+.pokemon-type-dragon {
+  --type: "龙";
+}
+.pokemon-type-dark {
+  --type: "恶";
+}
+.pokemon-type-steel {
+  --type: "钢";
+}
+
+#pdw-slept-types .pokemon-type:not(.pokemon-type-none)::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 2px;
+  width: 1px;
+  background: inherit;
+  background-position-x: -3px;
+  transform-origin: left;
+  transform: scaleX(62);
+}
+
+#pdw-slept-types .pokemon-type::after {
+  content: var(--type);
+  position: absolute;
+  inset: 0;
+  color: white;
+  text-align: center;
+  font-size: 11px;
+  line-height: 17px;
+  font-weight: bold;
+}
+
+.supprot_rContents .section p,
+.supprot_rContents .section li {
+  line-break: strict;
+  overflow-wrap: anywhere;
+}
+
+#main .step > h3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+  text-indent: 0;
+}
+
+#main .step > h3 span {
+  width: 156px;
+  background: #78785a;
+  color: white;
+  font-size: 16px;
+  line-height: 30px;
+  text-align: center;
+}
+
+#main .step > h3 span[aria-current] {
+  color: #78785a;
+  background: white;
+}
+
+:is(#step1, #step2, #step3) a.buttons[aria-label] {
+  text-indent: 0;
+  text-decoration: none;
+}
+
+#steps ~ div a.buttons[aria-label] {
+  display: block;
+  background-size: calc(100% * 550 / 190) 200%;
+  background-position: left top !important;
+}
+
+#steps ~ div a.buttons[aria-label]:hover {
+  background-position-y: bottom !important;
+}
+
+:is(#step1, #step2, #step3) a.buttons[aria-label]::after {
+  content: attr(aria-label);
+  display: grid;
+  align-items: center;
+  height: 100%;
+  margin: 0 5px;
+  background: inherit;
+  background-position-x: 1%;
+  background-size: 5500% 200%;
+  color: black;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#report-contents :is(.nav a, .gbu-season-selector h3, #gts-ranking-selector a) {
+  position: relative;
+}
+
+#dialog-pokemon-selector .tabs a,
+#report
+  :is(
+    #report-header h1,
+    #report-header a,
+    .nav a,
+    #gts-ranking-selector a,
+    .gts-record-switcher a,
+    .gbu-season-selector h3,
+    .gbu-regulation-selector div,
+    .gbu-nav-yourrecords,
+    .myranking,
+    .comp-spec .pdf,
+    #gbu-ranking-area-filter,
+    #gbu-season-trend-pokemon-select,
+    #global-records-general-more
+  ) {
+  isolation: isolate;
+  text-indent: 0;
+  text-align: center;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 28px;
+  font-weight: bold;
+  color: white;
+  /* Use the edge of the current sprite to preserve its hover and selected states. */
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 var(--icon, 0px);
+    width: 1px;
+    background: inherit;
+    transform-origin: left;
+    transform: scaleX(var(--strip-width, 160));
+    pointer-events: none;
+  }
+}
+
+#dialog-pokemon-selector .tabs a {
+  position: relative;
+  --strip-width: 260;
+  line-height: 30px;
+}
+
+#dialog-pokemon-selector .tabs a:not(.selected):not(:hover),
+#report #gts-ranking-selector a:not(.selected):not(:hover),
+#report .myranking.disabled {
+  color: #aaa;
+}
+
+#report #report-header h1 {
+  --icon: 54px;
+  --strip-width: 298;
+  text-align: left;
+  text-indent: 60px;
+  font-size: 32px;
+  line-height: 136px;
+}
+
+#report #report-header a {
+  font-size: 19px;
+  line-height: 155px;
+}
+
+#report
+  #report-contents
+  :is(.gts-nav-ranking, .gts-nav-pokemon, .gts-nav-area, .gbu-nav-ranking, .gbu-nav-trend) {
+  --strip-width: 200;
+  font-size: 18px;
+  line-height: 43px;
+}
+
+#report
+  #report-contents
+  :is(
+    .gts-nav-pokemon-select,
+    .gts-nav-area-select,
+    .global-records-nav-area,
+    .gbu-season-selector h3,
+    #gbu-ranking-area-filter,
+    #gbu-season-trend-pokemon-select
+  ) {
+  --icon: 36px;
+  --strip-width: 124;
+  text-indent: 26px;
+}
+
+#report .gts-record-switcher a {
+  --strip-width: 166;
+}
+#report .gbu-nav-yourrecords {
+  --strip-width: 182;
+}
+#report #report-contents .gbu-regulation-selector div {
+  --strip-width: 170;
+  line-height: 40px;
+}
+#report #report-contents .comp-spec .pdf {
+  --strip-width: 262;
+  line-height: 24px;
+}
+#report #report-contents #gts-ranking-selector a {
+  line-height: 72px;
+}
+
+#report #report-contents h2 {
+  color: white;
+  text-indent: 40px;
+  font-size: 19px;
+  line-height: 21px;
+  text-shadow: 0 0 3px var(--accent, #268cca);
+  background: linear-gradient(var(--accent, #00eaff), var(--accent, #00eaff)) 40px 26px / 100% 3px
+    no-repeat;
+}
+
+#report #gbu {
+  --accent: #ff5700;
+}
+#report #wifi-competitions {
+  --accent: #f80000;
+}
+#report #global-records {
+  --accent: #00ae60;
+}
+#report #wifi-comp-detail h2 {
+  text-indent: 100px;
+}

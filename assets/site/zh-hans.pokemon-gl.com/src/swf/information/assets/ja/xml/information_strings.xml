@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">	
+	<string id="pg_aw_0">全部</string>
+	<string id="pg_aw_2">宝可梦全球连接</string>
+	<string id="pg_aw_3">宝可梦梦境世界</string>
+	<string id="pg_aw_4">全球对战联盟</string>
+	<string id="pg_aw_5">大赛</string>
+	<string id="pg_aw_6">重要通知</string>
+	<string id="pg_aw_7">信息一览</string>
+	<string id="pg_aw_8">日期</string>
+	<string id="pg_aw_9">分类</string>
+	<string id="pg_aw_10">标题</string>
+	<string id="pg_aw_14">按分类筛选</string>
+	<string id="pg_bx_1">查看详情</string>
+	<string id="pg_alh_1">没有找到相关信息。</string>
+	<string id="pg_alh_2">关闭</string>
+</data>

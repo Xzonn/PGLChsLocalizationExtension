@@ -1,0 +1,5 @@
+/assets/fonts/*.otf
+/dist/
+/ffdec/
+/node_modules/
+__pycache__/

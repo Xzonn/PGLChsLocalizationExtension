@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="s_aa_3">返回特别家园</string>
+	<string id="h_ca_20">查看特别家园地图</string>
+	<string id="fr_aa_8">前往特别家园</string>
+	<string id="y_aa_9">梦境岛　“宝可梦咖啡馆之森”</string>
+	<string id="y_zd_4">从特别家园来到了梦境岛。决定前往“宝可梦咖啡馆之森”。</string>
+	<string id="y_aa_8">返回特别家园</string>
+	<string id="h_ca_11">查看留言板</string>
+	<string id="h_ca_12">查看详情页</string>
+	<string id="sp_pokemon_comment_01">是“宝可梦咖啡馆”的花椰猴。咖啡馆里来了客人，它好像很开心。</string>
+	<string id="sp_pokemon_comment_02">是“宝可梦咖啡馆”的爆香猴。它好像想和来咖啡馆的客人成为好朋友。</string>
+	<string id="sp_pokemon_comment_03">是“宝可梦咖啡馆”的冷水猴。它和花椰猴、爆香猴配合得非常默契！</string>
+	<string id="h_da_5">前往特别家园</string>
+	<string id="h_da_7">特别家园地图</string>
+	<string id="dialog_36">关闭</string>
+
+	<string id="sp_interior_0_mat">是“咖啡馆的地垫”。
+上面印着宝可梦咖啡馆的标志。</string>
+	<string id="sp_interior_1_table">是“咖啡馆的桌子”。
+宝可梦们好像也很享受围坐在桌边喝咖啡的气氛。</string>
+	<string id="sp_interior_2_cushon">是“咖啡馆的靠垫”。
+靠在饼干形状的靠垫上，
+宝可梦们好像也很放松。</string>
+	<string id="sp_interior_3_coffee">是“咖啡馆的壶”。</string>
+	<string id="sp_interior_4_redcup">是“咖啡馆的红杯子”。</string>
+	<string id="sp_interior_5_greencup">是“咖啡馆的绿杯子”。</string>
+	<string id="sp_interior_6_bluecup">是“咖啡馆的蓝杯子”。</string>
+
+	<string id="y_ad_15">[ポケモン名]好像口渴了。</string>
+	<string id="y_ad_16">要和[ポケモン名]一起运送饮料吗？</string>
+	<string id="y_ag_10">运送饮料失败了。</string>
+	<string id="y_ag_11">退出了运送饮料游戏。</string>
+
+</data>

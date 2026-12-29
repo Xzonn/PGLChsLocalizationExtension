@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+	<string id="Xz_aa_1">欢迎你！</string>
+	<string id="Xz_ab_1"><![CDATA[我叫<span class='emphasis'>真菰</span>。
+如你所见，我是个研究员。]]></string>
+	<string id="Xz_ac_1">经过我的研究，
+我们居然能亲身体验宝可梦做的梦了！</string>
+	<string id="Xz_ad_1"><![CDATA[这里的名字就叫<span class='emphasis'>宝可梦梦境世界</span>！]]></string>
+	<string id="Xz_ae_1"><![CDATA[有了<span class='emphasis'>游戏同步</span>，
+就能利用梦的烟雾，
+取出熟睡中的宝可梦的记忆了！]]></string>
+	<string id="Xz_af_1"><![CDATA[我还有个更了不起的发现！
+通过<span class='emphasis'>游戏同步</span>入睡的宝可梦，
+睡着的时候会做梦哦。]]></string>
+	<string id="Xz_ag_1"><![CDATA[用<span class='emphasis'>游戏同步</span>唤醒熟睡的宝可梦后，
+它做的梦就会在合众地区中心
+一个叫做<span class='emphasis'>连入</span>的空间里变成现实！！]]></string>
+	<string id="Xz_ah_1"><![CDATA[<span class='emphasis'>游戏同步</span>很厉害吧！]]></string>
+	<string id="Xz_ai_1"><![CDATA[在<span class='emphasis'>宝可梦全球连接</span>绑定<span class='emphasis'>游戏同步ID</span>后，
+你就能在<span class='emphasis'>宝可梦梦境世界</span>里，
+亲身体验熟睡中的宝可梦正在做的梦哦！]]></string>
+	<string id="Xz_aj_1"><![CDATA[哎呀，你好像还没有绑定<span class='emphasis'>游戏同步ID</span>呢。]]></string>
+	<string id="Xz_ak_1"><![CDATA[在《宝可梦 黑／白》或《宝可梦 黑２／白２》中，
+从<span class='emphasis'>标题菜单</span>进入<span class='emphasis'>游戏同步设置</span>，就能查看<span class='emphasis'>游戏同步ID</span>。
+→<a href='event:MouseEvent' id='about_gamesync_idcode'><span class='emphasis'>游戏同步ID</span><span class='textlink'>的详细说明</span></a>]]></string>
+	<string id="Xz_al_1"><![CDATA[想绑定<span class='emphasis'>游戏同步ID</span>，请先到<span class='emphasis'>宝可梦全球连接</span>的<span class='emphasis'>个人主页</span>，]]></string>
+	
+	<string id="Xz_ao_1"><![CDATA[想通过<span class='emphasis'>游戏同步</span>让宝可梦入睡的话，
+请在《宝可梦 黑／白》或《宝可梦 黑２／白２》中
+启动<span class='emphasis'>Ｃ装置</span>！]]></string>
+	<string id="Xz_ap_1"><![CDATA[触摸<span class='emphasis'>Ｃ装置</span>画面上的<span class='emphasis'>Wi-Fi</span>，
+再触摸出现的<span class='emphasis'>游戏同步</span>按钮，选出要让它入睡的宝可梦吧。]]></string>
+	<string id="Xz_aq_1"><![CDATA[在<span class='emphasis'>宝可梦梦境世界</span>尽情做了一场梦之后，
+就把熟睡的宝可梦叫醒吧。]]></string>
+	<string id="Xz_ar_1"><![CDATA[通过<span class='emphasis'>游戏同步</span>唤醒宝可梦后，
+再使用<span class='emphasis'>Ｃ装置</span>前往<span class='emphasis'>连入</span>，
+宝可梦做的梦就变成现实了！]]></string>
+	<string id="Xz_as_1"><![CDATA[对了，有件事你要注意一下。
+使用<span class='emphasis'>游戏同步</span>需要消耗庞大的能量，
+所以每天只能让宝可梦入睡1次。]]></string>
+	<string id="Xz_at_1">而且这个系统还在开发中……有些宝可梦还不能入睡呢。</string>
+	<string id="Xz_au_1">不过，多亏了全世界的玩家传来的记录，我的研究每天都有进展哦！
+今后我会让更多种类的宝可梦都能入睡的！</string>
+	<string id="Xz_aw_1"><![CDATA[来到<span class='emphasis'>宝可梦梦境世界</span>后，首先抵达的就是这里。
+我把这里叫做<span class='emphasis'>家园</span>。]]></string>
+	<string id="Xz_ax_1">我特别送你一栋房子！要好好爱惜它哦！</string>
+	<string id="Xz_ba_1"><![CDATA[此外，在<span class='emphasis'>宝可梦梦境世界</span>里，
+你还可以种植<span class='emphasis'>树果</span>，到别人的<span class='emphasis'>家园</span>去玩，
+也可以去住着许多宝可梦的<span class='emphasis'>梦境岛</span>探险哦。]]></string>
+	<string id="Xz_bb_1"><![CDATA[我送了你一些<span class='emphasis'>树果</span>，试着种种看吧！]]></string>
+	<string id="Xz_bd_1"><![CDATA[好啦，爱做梦的少女
+<span class='emphasis'>真菰</span>小姐就介绍到这里！]]></string>
+	
+	<string id="Xz_bf_1"><![CDATA[想通过<span class='emphasis'>游戏同步</span>让宝可梦入睡的话，
+请在游戏里启动<span class='emphasis'>Ｃ装置</span>！]]></string>
+	<string id="Xz_bg_1"><![CDATA[触摸<span class='emphasis'>Ｃ装置</span>画面上的<span class='emphasis'>Wi-Fi</span>，
+再触摸出现的<span class='emphasis'>游戏同步</span>按钮，选出要让它入睡的宝可梦吧。]]></string>
+	<string id="Xz_bh_1"><![CDATA[在<span class='emphasis'>宝可梦梦境世界</span>尽情做了一场梦之后，
+就把熟睡的宝可梦叫醒吧。]]></string>
+	<string id="Xz_bi_1"><![CDATA[通过<span class='emphasis'>游戏同步</span>唤醒宝可梦后，
+再使用<span class='emphasis'>Ｃ装置</span>前往<span class='emphasis'>连入</span>，
+宝可梦做的梦就变成现实了！]]></string>
+	<string id="Xz_bj_1"><![CDATA[对了，有件事你要注意一下。
+使用<span class='emphasis'>游戏同步</span>需要消耗庞大的能量，
+所以每天只能让宝可梦入睡1次。]]></string>
+	<string id="Xz_bk_1">而且这个系统还在开发中……有些宝可梦还不能入睡呢。</string>
+	<string id="Xz_bl_1">不过，多亏了全世界的玩家传来的记录，我的研究每天都有进展哦！
+今后我会让更多种类的宝可梦都能入睡的！</string>
+	<string id="Xz_bm_1"><![CDATA[来到<span class='emphasis'>宝可梦梦境世界</span>后，首先抵达的就是这里。
+我把这里叫做<span class='emphasis'>家园</span>。]]></string>
+	<string id="Xz_bn_1">我特别送你一栋房子！要好好爱惜它哦！</string>
+	<string id="Xz_bo_1"><![CDATA[在<span class='emphasis'>宝可梦梦境世界</span>里，
+你可以种植<span class='emphasis'>树果</span>，到别人的<span class='emphasis'>家园</span>去玩，
+也可以去住着许多宝可梦的<span class='emphasis'>梦境岛</span>探险哦。]]></string>
+	<string id="Xz_bp_1"><![CDATA[我送了你一些<span class='emphasis'>树果</span>，试着种种看吧！]]></string>
+	<string id="Xz_bq_1"><![CDATA[好啦，爱做梦的少女
+<span class='emphasis'>真菰</span>小姐就介绍到这里！]]></string>
+	<string id="Xz_br_1">宝可梦们究竟
+会做什么样的梦呢……？</string>
+	<string id="Xz_bs_1">你好像还没有让宝可梦入睡呢……</string>
+	<string id="Xz_bt_1"><![CDATA[想通过<span class='emphasis'>游戏同步</span>让宝可梦入睡的话，
+请在游戏里启动<span class='emphasis'>Ｃ装置</span>！]]></string>
+	<string id="Xz_bu_1"><![CDATA[触摸<span class='emphasis'>Ｃ装置</span>画面上的<span class='emphasis'>Wi-Fi</span>，
+再触摸出现的<span class='emphasis'>游戏同步</span>按钮，选出要让它入睡的宝可梦吧。]]></string>
+	<string id="Xz_bv_1"><![CDATA[在<span class='emphasis'>宝可梦梦境世界</span>尽情做了一场梦之后，
+就把熟睡的宝可梦叫醒吧。]]></string>
+	<string id="Xz_bw_1"><![CDATA[通过<span class='emphasis'>游戏同步</span>唤醒宝可梦后，
+再使用<span class='emphasis'>Ｃ装置</span>前往<span class='emphasis'>连入</span>，
+宝可梦做的梦就变成现实了！]]></string>
+	<string id="Xz_bx_1"><![CDATA[对了，有件事你要注意一下。
+使用<span class='emphasis'>游戏同步</span>需要消耗庞大的能量，
+所以每天只能让宝可梦入睡1次。]]></string>
+	<string id="Xz_by_1">而且这个系统还在开发中……有些宝可梦还不能入睡呢。</string>
+	<string id="Xz_bz_1">不过，多亏了全世界的玩家传来的记录，我的研究每天都有进展哦！
+今后我会让更多种类的宝可梦都能入睡的！</string>
+	<string id="Xz_ca_1"><![CDATA[请先让宝可梦入睡，
+再来<span class='emphasis'>宝可梦梦境世界</span>哦。]]></string>
+	<string id="Xv_aa_1"><![CDATA[这里就是你的家。
+这座岛叫做<span class='emphasis'>家园</span>。]]></string>
+	<string id="Xv_ab_1"><![CDATA[在<span class='emphasis'>家园</span>里，你可以做很多事情哦！]]></string>
+	<string id="Xv_ac_1">点击←→↑↓按钮就能移动！</string>
+	<string id="Xv_ad_1"><![CDATA[你可以种植<span class='emphasis'>树果</span>，]]></string>
+	<string id="Xv_ae_1"><![CDATA[也可以和其他玩家交换<span class='emphasis'>道具</span>和<span class='emphasis'>树果</span>。]]></string>
+	<string id="Xv_af_1"><![CDATA[另外，走过通往<span class='emphasis'>梦境岛</span>的桥，就能到<span class='emphasis'>梦境岛</span>去哦！]]></string>
+	<string id="Xv_ag_1"><![CDATA[点击房子的<span class='emphasis'>门</span>就能进入房间。]]></string>
+	<string id="Xv_ah_1"><![CDATA[家门前放着的是<span class='emphasis'>脚印地垫</span>。
+来你<span class='emphasis'>家园</span>玩的宝可梦会在上面留下脚印哦！]]></string>
+	<string id="Xv_ai_1">试着点击左上角的“查看梦境好友地图”按钮吧！</string>
+	<string id="Xv_aj_1"><![CDATA[这样就能看到你的<span class='emphasis'>梦境好友</span>的<span class='emphasis'>家园</span>了！]]></string>
+	<string id="Xv_ak_1"><![CDATA[点击右上角的电源按钮，就能退出<span class='emphasis'>宝可梦梦境世界</span>，
+唤醒宝可梦。]]></string>
+	<string id="Xv_al_1"><![CDATA[如果没点击电源按钮就离开<span class='emphasis'>宝可梦梦境世界</span>，
+就没法唤醒宝可梦了。要注意哦！]]></string>
+	<string id="Xv_am_1"><![CDATA[在<span class='emphasis'>宝可梦梦境世界</span>里尽情享受宝可梦的美梦吧！]]></string>
+	<string id="Xe_aa_1"><![CDATA[这里会显示你在<span class='emphasis'>宝可梦梦境世界</span>里结识的<span class='emphasis'>梦境好友</span>。]]></string>
+	<string id="Xe_ab_1">记得在“个人主页”中确认你的个人资料公开范围哦。</string>
+	<string id="Xe_ac_1"><![CDATA[将个人资料设为<span class='emphasis'>“向所有玩家公开”</span>，就能和<span class='emphasis'>梦境好友</span>交流了。
+还有机会和同样在宝可梦梦境世界游玩的<span class='emphasis'>某地的某某</span>成为梦境好友哦！]]></string>
+	<string id="Xf_aa_1"><![CDATA[这里就是你的<span class='emphasis'>房间</span>。
+我来教你怎么使用吧！]]></string>
+	<string id="Xf_ab_1"><![CDATA[这是<span class='emphasis'>宝箱</span>。]]></string>
+	<string id="Xf_ac_1"><![CDATA[你在<span class='emphasis'>宝可梦梦境世界</span>里收集的<span class='emphasis'>树果</span>和<span class='emphasis'>道具</span>都会放在里面。]]></string>
+	<string id="Xf_ad_1"><![CDATA[收集到的<span class='emphasis'>树果</span>和<span class='emphasis'>道具</span>，
+可以作为<span class='emphasis'>梦之碎片</span>送到<span class='emphasis'>连入之森</span>入口处的少年那里。]]></string>
+	<string id="Xf_ae_1"><![CDATA[等宝可梦从梦中醒来，就去<span class='emphasis'>连入之森</span>看看吧！
+在森林入口处的少年那里能领到<span class='emphasis'>梦之碎片</span>哦。]]></string>
+	<string id="Xf_af_1"><![CDATA[这是<span class='emphasis'>友好板</span>。]]></string>
+	<string id="Xf_ag_1"><![CDATA[向梦境之树许愿，想和在<span class='emphasis'>梦境岛</span>遇见的宝可梦成为伙伴后，
+那只宝可梦的照片就会贴在这块<span class='emphasis'>友好板</span>上。]]></string>
+	<string id="Xf_ah_1"><![CDATA[<span class='emphasis'>友好板</span>上的宝可梦
+会出现在<span class='emphasis'>连入</span>的<span class='emphasis'>森林广场</span>。]]></string>
+	<string id="Xf_ai_1"><![CDATA[出现在<span class='emphasis'>森林广场</span>的宝可梦
+一定会成为你的伙伴哦。]]></string>
+	<string id="Xf_aj_1"><![CDATA[对了！
+<span class='emphasis'>友好板</span>上的照片超过50张后，就不能去<span class='emphasis'>梦境岛</span>了。要注意哦！]]></string>
+	<string id="Xf_ak_1"><![CDATA[这是<span class='emphasis'>梦境目录</span>。
+你可以在这里购买装点<span class='emphasis'>房间</span>的<span class='emphasis'>装饰品</span>哦！]]></string>
+	<string id="Xf_al_1"><![CDATA[想要<span class='emphasis'>装饰品</span>的话，可以用<span class='emphasis'>树果</span>来换。]]></string>
+	<string id="Xf_am_1"><![CDATA[点击“布置房间”按钮，就能把<span class='emphasis'>装饰品</span>摆在喜欢的位置。]]></string>
+	<string id="Xc_aa_1"><![CDATA[这里是<span class='emphasis'>分享架</span>。
+你可以在这里和其他玩家交换<span class='emphasis'>道具</span>和<span class='emphasis'>树果</span>。]]></string>
+	<string id="Xc_ab_1">我来教你怎么使用吧！</string>
+	<string id="Xc_ac_1"><![CDATA[点击架子上空着的位置，你的<span class='emphasis'>宝箱</span>就会打开！]]></string>
+	<string id="Xc_ad_1"><![CDATA[选出你想<span class='emphasis'>分享</span>的物品吧。]]></string>
+	<string id="Xc_ae_1">放到架子上了！
+要是有来玩的玩家愿意和你交换就好啦！</string>
+	<string id="Xd_ab_1"><![CDATA[你可以在这里和其他玩家交换<span class='emphasis'>道具</span>和<span class='emphasis'>树果</span>。]]></string>
+	<string id="Xd_ac_1">我来教你怎么使用吧！</string>
+	<string id="Xd_ad_1">选出你想要的物品吧。</string>
+	<string id="Xd_ae_1"><![CDATA[接下来会打开你的<span class='emphasis'>宝箱</span>，
+请选出你要拿来交换的物品。]]></string>
+	<string id="Xd_af_1"><![CDATA[<span class='emphasis'>道具</span>和<span class='emphasis'>树果</span>都可以在<span class='emphasis'>梦境岛</span>捡到哦。
+和不同的玩家一起享受交换的乐趣吧！]]></string>
+	<string id="Xg_aa_1"><![CDATA[这里就是<span class='emphasis'>梦境岛</span>。]]></string>
+	<string id="Xg_ab_1"><![CDATA[<span class='emphasis'>梦境岛</span>是个住着许多宝可梦的神奇地方……]]></string>
+	<string id="Xg_ac_1"><![CDATA[每次沿途的风景都不一样，却总会走到一棵大树前。
+来过这里的玩家都叫它“能实现心愿的<span class='emphasis'>梦境之树</span>”。]]></string>
+	<string id="Xg_ad_1">好啦，赶快出发吧！
+希望你能遇到很多宝可梦！</string>
+	<string id="Xg_ae_1">点击←→↑↓按钮就能移动！</string>
+	<string id="Xg_ag_1">啊！那边好像有什么在动！
+说不定有宝可梦藏在那里哦！</string>
+	<string id="Xg_ah_1">试着点击有动静的地方吧。</string>
+	<string id="Xg_ai_1">这只宝可梦想和你交朋友呢！</string>
+	<string id="Xg_aj_1">和宝可梦一起玩吧！</string>
+	<string id="Xg_ak_1">玩得好就能和宝可梦成为好朋友哦！</string>
+	<string id="Xg_al_1">试着点击闪闪发光的地方吧。</string>
+	<string id="Xg_am_1"><![CDATA[在<span class='emphasis'>梦境岛</span>可以捡到<span class='emphasis'>道具</span>和<span class='emphasis'>树果</span>哦。]]></string>
+	<string id="Xg_an_1"><![CDATA[这就是<span class='emphasis'>梦境之树</span>……真漂亮啊……]]></string>
+	<string id="Xg_ao_1">已经有很多宝可梦在这里实现了心愿哦！</string>
+	<string id="Xg_ap_1">我来告诉你怎么许愿吧。</string>
+	<string id="Xg_aq_1"><![CDATA[点击小祠堂，
+放上1个<span class='emphasis'>树果</span>吧。]]></string>
+	<string id="Xg_ar_1">你在梦境岛上交到的宝可梦朋友，
+梦境之树全都记得哦。</string>
+	<string id="Xg_as_1">它会问你想和哪只宝可梦成为伙伴，
+请选出你想结为伙伴的宝可梦吧。</string>
+	<string id="Xg_at_1"><![CDATA[许完愿就会回到<span class='emphasis'>家园</span>。]]></string>
+	<string id="Xg_au_1"><![CDATA[哎呀，你在<span class='emphasis'>梦境岛</span>上好像还没交到宝可梦朋友呢。]]></string>
+	<string id="Xg_av_1">如果发现哪里有动静，就点击那里看看吧。
+说不定有宝可梦藏在那里哦！</string>
+	<string id="Xg_aw_1">遇到宝可梦就和它一起玩吧！</string>
+	<string id="Xg_ax_1">玩得好就能和宝可梦成为好朋友哦！</string>
+	<string id="Xg_ay_1"><![CDATA[先回到<span class='emphasis'>家园</span>，之后再来<span class='emphasis'>梦境之树</span>吧。]]></string>
+	<string id="Xa_aa_1"><![CDATA[这里是田地。
+你可以在这里种植<span class='emphasis'>树果</span>。]]></string>
+	<string id="Xa_ab_1"><![CDATA[在<span class='emphasis'>宝可梦梦境世界</span>里，可以用<span class='emphasis'>树果</span>交换<span class='emphasis'>装饰品</span>，
+也可以参加需要用到<span class='emphasis'>树果</span>的游戏。]]></string>
+	<string id="Xa_ac_1"><![CDATA[我来教你怎么种植<span class='emphasis'>树果</span>吧！]]></string>
+	<string id="Xa_ad_1"><![CDATA[点击<span class='emphasis'>松软的土壤</span>，就能看到你持有的<span class='emphasis'>树果</span>。 ]]></string>
+	<string id="Xa_ae_1"><![CDATA[选出你想种的<span class='emphasis'>树果</span>吧。]]></string>
+	<string id="Xa_af_1"><![CDATA[<span class='emphasis'>树果</span>种好啦！]]></string>
+	<string id="Xa_ag_1">记得用喷壶浇水，别让土壤变干了哦！</string>
+	<string id="Xa_ah_1"><![CDATA[点击种了<span class='emphasis'>树果</span>的地方，]]></string>
+	<string id="Xa_ai_1">就能用喷壶浇水了。</string>
+	<string id="Xa_aj_1"><![CDATA[等<span class='emphasis'>树果</span>成熟后，]]></string>
+	<string id="Xa_ak_1"><![CDATA[就来采摘<span class='emphasis'>树果</span>吧！]]></string>
+	<string id="Xa_al_1"><![CDATA[摘下的<span class='emphasis'>树果</span>会放进<span class='emphasis'>宝箱</span>里哦。]]></string>
+	<string id="Xa_am_1"><![CDATA[多种些<span class='emphasis'>树果</span>，在<span class='emphasis'>宝可梦梦境世界</span>尽情游玩吧！]]></string>
+	<string id="Xb_aa_1"><![CDATA[这是通往<span class='emphasis'>梦境岛</span>的桥。
+走过这座桥，就能到<span class='emphasis'>梦境岛</span>去。]]></string>
+	<string id="Xb_ab_1"><![CDATA[<span class='emphasis'>梦境岛</span>是个住着许多宝可梦的神奇地方……]]></string>
+	<string id="Xb_ac_1">宝可梦们在梦里过着什么样的生活，我也还在研究呢……</string>
+	<string id="Xb_ad_1">有了你传来的记录，我的研究就能不断取得进展哦。
+今后还请多多关照啦！</string>
+	<string id="Xz_am_3">现在绑定</string>
+	<string id="Xz_am_4">暂不绑定</string>
+	<string id="Xz_am_2"><![CDATA[选择<span class='emphasis'>［绑定游戏］</span>进行绑定吧。]]></string>
+	<string id="Xz_be_2"><![CDATA[你想不想先体验一下<span class='emphasis'>食梦梦</span>的梦呢？]]></string>
+	<string id="Xz_be_3">是</string>
+	<string id="Xz_be_4">再听一次说明</string>
+</data>

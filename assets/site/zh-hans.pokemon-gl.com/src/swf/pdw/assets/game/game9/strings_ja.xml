@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">
+
+<string id="DIALOG_TUTORIAL_TITLE">冰上接甜点　玩法说明</string>
+
+<string id="DIALOG_TUTORIAL_INFO0">点击冰面上的格子，
+就可以滑到那里。
+在规定时间内多收集甜点，
+争取高分吧！</string>
+<string id="DIALOG_TUTORIAL_INFO1">在冰面上滑行或停留太久，
+冰面就会裂开哦。
+掉进水里后要过一会儿才能回来，
+移动时要小心！</string>
+
+<string id="DIALOG_BUTTON_START">开始</string>
+<string id="DIALOG_BUTTON_START_S">开始</string>
+
+<string id="BUTTON_TOP_EXIT">退出游戏</string>
+
+<string id="MESSAGE_WINDOW_PLAY_FIRST">点击冰面，滑到甜点那里吧！</string>
+<string id="MESSAGE_WINDOW_IIOKASHI">好多美味的甜点掉下来了！</string>
+<string id="MESSAGE_WINDOW_GANBARE10">加油！还剩10秒！</string>
+
+<string id="DIALOG_EXIT_INFO">要退出这个游戏吗？
+如果退出，就无法和{BUDDY_NAME}
+成为好朋友了。</string>
+
+<string id="DIALOG_BUTTON_YES">是</string>
+<string id="DIALOG_BUTTON_YES_S">是</string>
+<string id="DIALOG_BUTTON_NO">否</string>
+<string id="DIALOG_BUTTON_NO_S">否</string>
+
+<string id="DIALOG_RESULT_TITLE">成绩</string>
+
+
+<string id="DIALOG_RESULT_KO_0">个</string>
+<string id="DIALOG_RESULT_KO_1">个</string>
+<string id="DIALOG_RESULT_KO_2">个</string>
+<string id="DIALOG_RESULT_KO_3">个</string>
+<string id="DIALOG_RESULT_POINT_0">分</string>
+<string id="DIALOG_RESULT_POINT_1">分</string>
+<string id="DIALOG_RESULT_POINT_2">分</string>
+<string id="DIALOG_RESULT_POINT_3">分</string>
+<string id="DIALOG_RESULT_POINT_4">分</string>
+<string id="DIALOG_RESULT_POINT_5">分</string>
+
+
+<string id="DIALOG_RESULT_BONUS">冠军奖励</string>
+<string id="DIALOG_RESULT_TOTAL">合计</string>
+<string id="DIALOG_BUTTON_CLOSE">关闭</string>
+<string id="DIALOG_BUTTON_CLOSE_S">关闭</string>
+
+
+
+
+<string id="ICON_ME">你</string>
+
+
+<string id="POKEMON_NAME_NPC_0">泡沫栗鼠</string>
+<string id="POKEMON_NAME_NPC_1">冷水猴</string>
+<string id="POKEMON_NAME_NPC_2">奇鲁莉安</string>
+<string id="POKEMON_NAME_NPC_3">小猫怪</string>
+<string id="POKEMON_NAME_NPC_4">玛力露</string>
+<string id="POKEMON_NAME_NPC_5">卷卷耳</string>
+<string id="POKEMON_NAME_NPC_6">水跃鱼</string>
+<string id="POKEMON_NAME_NPC_7">迷唇娃</string>
+<string id="POKEMON_NAME_NPC_8">利欧路</string>
+<string id="POKEMON_NAME_NPC_9">海豹球</string>
+<string id="POKEMON_NAME_NPC_10">小山猪</string>
+<string id="POKEMON_NAME_NPC_11">雪童子</string>
+
+<string id="POKEMON_NAME_PC_0">魔尼尼</string>
+<string id="POKEMON_NAME_PC_1">水水獭</string>
+<string id="POKEMON_NAME_PC_2">皮丘</string>
+<string id="POKEMON_NAME_PC_3">滑滑小子</string>
+
+
+
+<string id="MESSAGE_WINDOW">{STR}</string>
+<string id="POKEMON_STATUS_NAME_ME">{STR}</string>
+<string id="POKEMON_STATUS_NAME_ENEMY">{STR}</string>
+<string id="ICON_ENCOUNT">{BUDDY_NAME}</string>
+
+</data>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">	
+	<string id="pg_az_1">为游戏进行个性化设置</string>
+	<string id="pg_az_2">个性化设置</string>
+	<string id="pg_az_3">Ｃ装置皮肤</string>
+	<string id="pg_az_5">图鉴皮肤</string>
+	<string id="pg_az_7">音乐剧节目</string>
+	<string id="pg_az_9">返回</string>
+	
+	<string id="pg_az1_1">应用这些设置</string>
+	<string id="pg_az1_2">这样可以吗？</string>
+	<string id="pg_az1_3">Ｃ装置皮肤</string>
+	<string id="pg_az1_5">图鉴皮肤</string>
+	<string id="pg_az1_7">音乐剧节目</string>
+	<string id="pg_az1_9">不传送到DS</string>
+	
+	<string id="pg_az2_2">已完成个性化设置。</string>
+	<string id="pg_az2_1">OK</string>
+	
+	<string id="pg_ay_1">没有更改任何设置。</string>
+	<string id="pg_ay_2">OK</string>
+</data>

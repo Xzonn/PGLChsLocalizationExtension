@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<data locale="ja">	
+	<string id="pg_ame_1">出现了问题。</string>
+	<string id="pg_amf_1">长时间无法与服务器通信。即将重新读取画面。</string>
+	<string id="pg_amg_1">需要使用本地存储。即将刷新页面。</string>	
+	<string id="pg_amb_1">要使用这项功能，请先在“宝可梦全球连接”绑定游戏同步ID。</string>
+	<string id="pg_amb_2">在《宝可梦 黑／白》或《宝可梦 黑２／白２》中推进冒险，获得Ｃ装置后，首次使用“游戏同步”时就能取得游戏同步ID。
+请在Ｃ装置的“Wi-Fi”中触摸“游戏同步”，按照提示操作。
+取得ID后，在“个人主页”中选择“绑定游戏”，即可将游戏同步ID绑定到“宝可梦全球连接”。请在宝可梦入睡后进行绑定。</string>
+	<string id="pg_amb_3">关闭</string>	
+	<string id="pg_amb_4">绑定</string>	
+	<string id="pg_ama_4">pg_ama_4</string>
+	<string id="pg_ama_5">pg_ama_5</string>
+	<string id="pg_ama_1">返回</string>
+	<string id="pg_ay_2">OK</string>
+	<string id="pg_opa_1">正在读取。</string>
+</data>
