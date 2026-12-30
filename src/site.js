@@ -387,7 +387,18 @@ function installGameTranslations() {
 }
 
 function installMessages() {
-  const { englishMessages, messages, tables } = locale;
+  const { englishMessages, messages } = locale;
+  const original = PGL.Text.get;
+  PGL.Text.get = function (key, language) {
+    const source = language || PGL.language || window.theme?.language;
+    if (!["ja", "en"].includes(source)) return original.call(this, key, language);
+    if (source === "en" && Object.hasOwn(englishMessages, key)) return englishMessages[key];
+    return Object.hasOwn(messages, key) ? messages[key] : original.call(this, key, language);
+  };
+}
+
+function installPGL() {
+  const { tables } = locale;
   const initHtml = PGL.prototype._initHtml2;
   PGL.prototype._initHtml2 = function () {
     if (this.level === PGL.TRIAL) this.data.member.rom_name = locale.trial;
@@ -397,13 +408,6 @@ function installMessages() {
   PGL.prototype.getApi = function (api, params, callback, onError) {
     if (api === "pgl.journal.census") callback = [localizeData, callback];
     return getApi.call(this, api, params, callback, onError);
-  };
-  const original = PGL.Text.get;
-  PGL.Text.get = function (key, language) {
-    const source = language || PGL.language;
-    if (!["ja", "en"].includes(source)) return original.call(this, key, language);
-    if (source === "en" && Object.hasOwn(englishMessages, key)) return englishMessages[key];
-    return Object.hasOwn(messages, key) ? messages[key] : original.call(this, key, language);
   };
   const states = PGL.PDW.prototype.getStates;
   PGL.PDW.prototype.getStates = function () {
@@ -459,7 +463,44 @@ document.addEventListener(
       /^\/(pdw|campaign|customize|mailer|information|gbu|wifi|report)(\/|$)/.test(location.pathname)
     )
       installGameTranslations();
-    if (path === "/assets/global/js/pgl.js") installMessages();
+    if (path === "/assets/global/js/pgl.js") installPGL();
+    if (path === "/assets/global/js/pgl.js" || path === "/profile/assets/js/bw-profile.js")
+      installMessages();
+    if (path === "/theme/assets/js/theme.js") {
+      theme.bind("initialize", () => {
+        if (!document.querySelector("#pgl-stats-charts, #profile-container")) return;
+        const getApi = theme.get_api;
+        theme.get_api = function (api, ...args) {
+          if (api === "pgl.top.index") {
+            const callback = args[0];
+            args[0] = (data) => {
+              localizeData(data.census_list);
+              const games = locale.tables.game.id;
+              data.game_names = {
+                black: games[21],
+                white: games[20],
+                black_2: games[23],
+                white_2: games[22],
+              };
+              callback(data);
+            };
+          } else if (
+            api === "pgl.member.profile.my_pdw_profile_by_pgl" &&
+            theme.level === theme.TRIAL
+          ) {
+            const callback = args[1];
+            args[1] = (data) => {
+              if (Number(data.pokemon_no) === 517) {
+                data.pokemon_nickname = PGL.Text.get("trial.pokemon.nickname");
+                data.oyaname = PGL.Text.get("trial.pokemon.ot");
+              }
+              callback(data);
+            };
+          }
+          return getApi.call(this, api, ...args);
+        };
+      });
+    }
     if (path === "/report/assets/js/pokemons.js") {
       const { sortedPokemons } = PGL.Report;
       const { compare } = new Intl.Collator("zh-CN-u-co-pinyin");

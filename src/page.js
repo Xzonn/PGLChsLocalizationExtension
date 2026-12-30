@@ -10,6 +10,7 @@ const {
   notices,
   account,
   common,
+  home,
   profile,
   register,
   report,
@@ -42,6 +43,7 @@ const words = {
   ...labels[section],
   ...notices,
   ...common,
+  ...(section === "" && home),
   ...(isAccount && account),
   ...(section === "profile" && profile),
   ...(section === "register" && register),
@@ -53,6 +55,9 @@ const news = "#information li.information, .dialog-information";
 const locations = [
   "#id_country option[value]:not([value=''])",
   "#place",
+  "#member-info-area",
+  "#pgl-area-info-name",
+  "#pgl-area-info-text-tzname",
   "td.country",
   ".country-name",
   ".capital-name",
@@ -79,6 +84,8 @@ const personal = [
   "[contenteditable]",
   "#select-language a",
   "#header-pglname",
+  "#member-info-pglname",
+  "#personal-information",
   ".member-info-pglname",
   "#pglname",
   "#name_preview",
@@ -86,6 +93,8 @@ const personal = [
   "#gscd_preview",
   ".your-gscd",
   "#pdw-pokemon-status .nickname",
+  "#profile-container #pdw-slept-nickname",
+  "#profile-container #pdw-slept-parent",
   ".nickname .value",
   "#pdw-slept-parent .value",
   ".user .name .value",
@@ -110,7 +119,7 @@ const personal = [
 const display = [
   ["#header-romname, #soft-romname, .game-card-name, #dialog-rom input[name=game]", names.game],
   [
-    "#pdw-slept-name, .member-info-pdw-pokemon, .gts-pokemon-name, .want-pokemon-name, .trade-pokemon-name, .pokemon .name",
+    "#pdw-slept-name, .member-info-pdw-pokemon, dd.member-info-sleptname, #pokemon-window .pokemon-name, .gts-pokemon-name, .want-pokemon-name, .trade-pokemon-name, .pokemon .name",
     names.pokemon,
   ],
   [
@@ -125,7 +134,7 @@ const display = [
     "#gts-pokemon-ranking .name, .gbu-combination-ranking .name, .gts-ranking-balloon .name, .gbu-ranking-balloon .name",
     names.pokemon,
   ],
-  ["#pdw-slept-nature .value, .nature .value", names.nature],
+  ["#pdw-slept-nature .value, #pdw-slept-character, .nature .value", names.nature],
   ["[class*='-pokemon-waza'], .pokemon .moves li", names.move],
   [".gts-pokemon-pokeitem, .trade-pokemon-pokeitem, .item .value", names.item],
   [".ability .value", names.ability],
@@ -152,7 +161,7 @@ function translateText(node) {
   if (!parent || !node.data.trim() || parent.closest(personal)) return;
   const value = node.data.trim().replace(/\s+/g, " ");
   let target;
-  if (parent.matches("#pdw-slept-types .label")) {
+  if (parent.matches("#pdw-slept-types .label, #pdw-pdw-info dt:has(+ #pdw-slept-types)")) {
     target = ui.type;
   } else if (parent.matches("th.relation, th.relation .sort-field")) {
     target = ui.relation;
@@ -160,6 +169,29 @@ function translateText(node) {
     target = ui.visibility[Array.from(parent.parentElement.children).indexOf(parent)];
   } else if (parent.matches("#id_birth_month option[value]:not([value=''])")) {
     target = Number(parent.value) + ui.month;
+  } else if (parent.matches("#pokemon-window .pokemon-weight")) {
+    target = value.replace(/ lbs?\.$/, "磅");
+  } else if (parent.matches("#login-control .member-info .updated-at")) {
+    target = value.replace(
+      /^(?:Last tucked-in time: |最後にねむらせた時間：)(\d+)\/(\d+) (\d+:\d+)$/,
+      ui.lastSleep
+    );
+  } else if (section === "" && parent.matches("#pdw-link-message, .dialog-body p span")) {
+    target =
+      translation(parent, value) ??
+      value
+        .replace(
+          /^(?:Your previous access time: |前回のアクセス時間は)(\d+)[/-](\d+) (\d+:\d+)(?:です。)?$/,
+          ui.lastVisit
+        )
+        .replace(
+          /^(?:(?:Next access|Access) available: in |アクセス受付時間 |次回は、)(\d+)(?: hours| hour\(s\)|時間後|時間後から受付いたします。)$/,
+          ui.afterHours
+        )
+        .replace(
+          /^(?:(?:Next access|Access) available: in |アクセス受付時間 |次回は、)(\d+)(?: minutes|分後|分後から受付いたします。)$/,
+          ui.afterMinutes
+        );
   } else if (parent.matches(".finside .datetime")) {
     target = value
       .replace(/^(.+?) 現在 （1時間1回更新）$/, ui.hourly)
@@ -186,7 +218,7 @@ function translateText(node) {
 function translateElement(element) {
   if (element.closest(news + "," + locations)) return;
   if (element.matches('#plugin > img[alt^="Install_Plugin_"]:not(:first-child)')) element.alt = "";
-  for (const attr of ["alt", "title", "placeholder", "aria-label"]) {
+  for (const attr of ["alt", "title", "placeholder", "aria-label", "data-unknown", "data-unlink"]) {
     const value = element.getAttribute(attr)?.trim().replace(/\s+/g, " ");
     if (!value) continue;
     const target = translation(element, value);
@@ -216,7 +248,7 @@ function translateTree(root) {
   while (walker.nextNode()) translateText(walker.currentNode);
   translateElement(root);
   for (const node of root.querySelectorAll(
-    "[alt], [title], [placeholder], [aria-label], input[type=submit]"
+    "[alt], [title], [placeholder], [aria-label], [data-unknown], [data-unlink], input[type=submit]"
   )) {
     translateElement(node);
   }
@@ -254,9 +286,18 @@ function registration() {
       pageWords[source] ?? registrationText[selectors.find((key) => paragraph.matches(key))];
     if (target) paragraph.textContent = target;
   }
-  const update = document.querySelector("#profile .about-updating-profile");
-  const accountLink = update?.querySelector("a");
-  if (accountLink) update.replaceChildren(ui.editAccount, accountLink, "。");
+  const accountLink = document.querySelector(
+    "#profile .about-updating-profile a, #dialog-disclosure .member-info-link-com"
+  );
+  if (accountLink) accountLink.parentElement.replaceChildren(ui.editAccount, accountLink, "。");
+  for (const rank of document.querySelectorAll(
+    "#gbu-record-ranking .gbu-record-ranking-value, #gbu-record-ranking td > span, #gbu td.ranking > .value"
+  )) {
+    rank.parentElement.replaceChildren(rank);
+  }
+  document.querySelectorAll("#steps > div").forEach((step, index) => {
+    step.textContent = ui.steps[index];
+  });
   for (const heading of document.querySelectorAll("#main .step > h3")) {
     heading.replaceChildren(
       ...ui.steps.map((label, index) => {
@@ -268,13 +309,21 @@ function registration() {
       })
     );
   }
-  for (const [id, text] of Object.entries(ui.buttons)) {
-    const button = document.getElementById(id);
-    if (button) button.setAttribute("aria-label", text);
-  }
 }
 
-function credits() {
+function footer() {
+  for (const map of document.querySelectorAll("#inline-footer-map, #footer-menu-map")) {
+    const inline = map.id === "inline-footer-map";
+    Array.from(map.areas).forEach((area, index) => {
+      const label = document.createElement("span");
+      label.textContent = area.alt = ui.footer[index];
+      label.setAttribute("aria-hidden", "true");
+      map.append(label);
+      const x = (inline ? 12 : 0) + (index % 2) * 60;
+      const y = (inline ? 8 : 0) + Math.floor(index / 2) * 16;
+      area.coords = [x, y, x + area.alt.length * 11, y + 15].join(",");
+    });
+  }
   const footer = document.querySelector(
     '#footer-links, #footer-legal-links, #footer-copy-row p, a[href="/privacy"] + a[href="/thanks"]'
   );
@@ -345,6 +394,10 @@ document.addEventListener(
     }
     document.dispatchEvent(new CustomEvent("pgl-zh-fonts", { detail: chrome.runtime.getURL("") }));
     document.documentElement.lang = "zh-" + script;
+    for (const [id, text] of Object.entries(ui.buttons)) {
+      const button = document.getElementById(id);
+      if (button) button.setAttribute("aria-label", text);
+    }
     const prompt = document.querySelector("#login-control .signup-prompt");
     if (prompt) prompt.textContent = ui.prompt;
     const customize = document.querySelector("#login-control .login-menu-customize-desc");
@@ -373,7 +426,7 @@ document.addEventListener(
     }
     const chapter = path.match(/^support\/help\/world\/(8\d\d)$/);
     if (chapter && manual[chapter[1]]) manualPage(chapter[1]);
-    credits();
+    footer();
     translateTree(document.documentElement);
     const observer = new MutationObserver((records) => {
       for (const change of records) {

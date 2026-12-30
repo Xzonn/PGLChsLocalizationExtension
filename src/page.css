@@ -43,7 +43,7 @@
 .dialog-buttons :empty::after,
 .pgl-zh-submit::after,
 :is(#step1, #step2, #step3) a.buttons[aria-label]::after,
-#pdw-slept-types .pokemon-type::after {
+:is(#pdw-slept-types, #pokemon-window) .pokemon-type::after {
   font-family: MiSansPGL, sans-serif;
 }
 
@@ -232,13 +232,623 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
 }
 
 #information li #report-link h2 {
-  top: 58px;
-  left: 26px;
-  right: 26px;
-  line-height: 52px;
+  top: 71px;
+  left: 34px;
+  right: 34px;
+  line-height: 33px;
   color: #ff3737;
   font-size: 26px;
-  border-radius: 12px;
+
+  &::after {
+    content: "查看更多";
+    position: absolute;
+    top: 33px;
+    left: 39px;
+    width: 93px;
+    background: inherit;
+    color: white;
+    font:
+      bold 14px/23px MiSansPGL,
+      sans-serif;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 75px;
+    left: 46px;
+    width: 40px;
+    height: 10px;
+    background: inherit;
+  }
+}
+
+.language-ja #sidebar > h1::after {
+  content: "宝可梦全球连接";
+  position: absolute;
+  left: 29px;
+  top: 91px;
+  width: 150px;
+  color: #ffcb24;
+  background: #103562;
+  font:
+    bold 11px/13px MiSansPGL,
+    sans-serif;
+  text-align: center;
+}
+
+#sidebar > #login-control {
+  background: inherit;
+  background-position-y: -117px;
+
+  & .member-info,
+  & dl,
+  & dt {
+    background-image: inherit;
+  }
+
+  & dt {
+    left: 20px;
+    width: 108px;
+    background-position: -20px -67px;
+    color: #abbfd3;
+    font:
+      bold 11px/15px MiSansPGL,
+      sans-serif;
+  }
+
+  & dt.member-info-pglname {
+    top: 4px;
+  }
+
+  & dt.member-info-pglname::before {
+    content: "PGL昵称";
+  }
+
+  & dt.member-info-romname {
+    top: 54px;
+    width: 100px;
+  }
+
+  & dt.member-info-romname::before {
+    content: "正在游玩的游戏";
+  }
+
+  & dt.member-info-sleptname {
+    top: 96px;
+  }
+
+  & dt.member-info-sleptname::before {
+    content: "正在熟睡的宝可梦";
+  }
+
+  & dt.member-info-pdwstatus {
+    top: 142px;
+    width: 158px;
+  }
+
+  & dt.member-info-pdwstatus::before {
+    content: "宝可梦梦境世界";
+  }
+
+  & dd:not(.member-info-romname) {
+    line-height: 16px;
+  }
+
+  & .updated-at {
+    white-space: nowrap;
+  }
+}
+
+.logged-in-white #sidebar > #login-control dt {
+  color: #555;
+}
+
+.trial #sidebar dd.member-info-romname,
+.interim-registered #sidebar dd.member-info-romname {
+  background-image: inherit;
+  background-position: -44px -70px;
+  top: 70px;
+  left: 44px;
+  width: 164px;
+  color: #0b528f;
+  font:
+    bold 14px/20px MiSansPGL,
+    sans-serif;
+  text-shadow: 0 0 2px white;
+  -webkit-text-stroke: 2px white;
+  paint-order: stroke fill;
+  text-align: right;
+}
+
+.trial #sidebar dd.member-info-romname::before {
+  content: "体验版";
+}
+
+.interim-registered #sidebar dd.member-info-romname::before {
+  content: "临时登记";
+}
+
+#sidebar > #information h2 span {
+  left: 0;
+  width: 105px;
+  padding-left: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 23px;
+  color: white;
+  border-radius: 4px 0 0;
+  background: linear-gradient(#40566e, #2b3b4e);
+}
+
+.logged-in-black #sidebar > #information h2 span {
+  background: linear-gradient(#555, #333);
+}
+
+.logged-in-white #sidebar > #information h2 span {
+  background: linear-gradient(white, #ccc);
+  color: #444;
+}
+
+#sidebar #information .information-icon-new::before {
+  content: "最新";
+  display: block;
+  margin: 1px 3px;
+  background: white;
+  color: #d00;
+  font:
+    bold 10px/12px MiSansPGL,
+    sans-serif;
+  text-align: center;
+}
+
+#login-menu a.sidebar-ui,
+#sidebar .information-more a,
+#sidebar .member-info-wakeup .sidebar-ui,
+#inline-footer-buttons a,
+#footer-menu-row .footer-buttons,
+.dialog-button
+  a:is(
+    .dialog-button-ok,
+    .dialog-button-back,
+    .dialog-button-wakeup,
+    .dialog-button-register,
+    .dialog-button-close
+  ) {
+  --indent: 4px;
+  font:
+    bold 12px/25px MiSansPGL,
+    sans-serif;
+  color: #28384a;
+  text-align: center;
+  text-decoration: none;
+  text-indent: 0;
+
+  &::after {
+    display: block;
+    height: 100%;
+    margin: 0 4px 0 var(--indent);
+    background: linear-gradient(white, #a0aab7);
+  }
+
+  &:hover::after {
+    background: linear-gradient(#a0aab7, white);
+  }
+}
+
+#login-menu .login-menu-profile a.sidebar-ui {
+  --indent: 26px;
+}
+
+#login-menu .login-menu-profile a::after {
+  content: "个人主页";
+}
+
+#login-menu .login-menu-logout a::after {
+  content: "退出登录";
+}
+
+#sidebar .information-more a {
+  --indent: 17px;
+  font-size: 11px;
+  line-height: 17px;
+
+  &::after {
+    content: "更多";
+  }
+}
+
+#sidebar .member-info-wakeup .sidebar-ui::after,
+#profile-container #pdw-wakeup a::after,
+.dialog-button a.dialog-button-wakeup::after {
+  content: "唤醒宝可梦";
+  font:
+    bold 11px/20px MiSansPGL,
+    sans-serif;
+}
+
+#sidebar .member-info-wakeup span.sidebar-ui::after {
+  color: #888;
+}
+
+#pgl-stats-charts dd.pgl-stats-chart2 {
+  & svg image {
+    display: none;
+  }
+
+  &::before,
+  &::after {
+    position: absolute;
+    top: 0;
+    width: 58px;
+    border-bottom: 1px solid currentColor;
+    font:
+      bold 10px/16px MiSansPGL,
+      sans-serif;
+  }
+
+  &::before {
+    content: "女孩";
+    left: 0;
+  }
+
+  &::after {
+    content: "男孩";
+    left: 71px;
+    text-align: right;
+  }
+}
+
+#pgl-ranking-label {
+  font-family: MiSansPGL, sans-serif;
+  white-space: nowrap;
+}
+
+#pokemon-window {
+  background-size: 0 0;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: inherit;
+    clip-path: path(evenodd, "M0 146H322V366H0ZM152 216H191V258H152Z");
+  }
+
+  &::after {
+    content: "● 这个地区入睡次数最多的宝可梦";
+    position: absolute;
+    left: 27px;
+    top: 126px;
+    color: #21262d;
+    font:
+      bold 11px/20px MiSansPGL,
+      sans-serif;
+  }
+
+  & .pokemon-window-info::before {
+    content: "身高\a体重";
+    white-space: pre;
+    color: white;
+    font:
+      bold 10px/22px MiSansPGL,
+      sans-serif;
+    background: linear-gradient(#202d3573 21px, #0a0e10b9 21px 22px, #202d3573 22px);
+    position: absolute;
+    left: 152px;
+    top: 216px;
+    width: 39px;
+    height: 42px;
+  }
+}
+
+#contents-menu .contents-link1 a span:first-child:not(:has(br)) {
+  display: grid;
+  align-content: center;
+  white-space: pre-line;
+}
+
+.language-ja #contents-menu .contents-link1 a::after {
+  content: "全球对战联盟";
+  position: absolute;
+  top: 84px;
+  left: 91px;
+  width: 110px;
+  border-radius: 6px;
+  background: white;
+  color: #c00;
+  font:
+    bold 10px/12px MiSansPGL,
+    sans-serif;
+  text-align: center;
+}
+
+.language-ja #contents-menu #pdw a::after {
+  content: "宝可梦梦境世界";
+  top: 76px;
+  color: #ae1168;
+}
+
+#contents-menu .contents-link2 a {
+  position: relative;
+  isolation: isolate;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    bottom: 4px;
+    left: 57px;
+    width: 1px;
+    background: inherit;
+    background-position: -57px calc(var(--row, 0px) - 4px);
+    transform: scaleX(106);
+    transform-origin: left;
+  }
+
+  &:hover::before {
+    background-position-x: -248px;
+  }
+
+  & span {
+    left: 57px;
+    width: 106px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 56px;
+    font-weight: bold;
+    color: white;
+  }
+}
+
+#contents-menu #safemail {
+  --row: -57px;
+}
+
+#contents-menu #customize {
+  --row: -113px;
+}
+
+#header:has(> #header-toplink) {
+  --label-left: 585px;
+
+  & #header-toplink {
+    background-image: inherit;
+    background-position: -270px -12px;
+    color: inherit;
+    text-align: center;
+    text-decoration: none;
+    font:
+      bold 12px/20px MiSansPGL,
+      sans-serif;
+  }
+
+  & #header-toplink::after {
+    content: "▶ " attr(aria-label);
+  }
+
+  & #header-toplink:hover {
+    text-decoration: underline;
+  }
+}
+
+.language-ja #header:has(> #header-toplink) {
+  --label-left: 545px;
+}
+
+:is(.not-signed-up, .trial, .interim-registered, .logged-in-white, .logged-in-black)
+  #header:has(> #header-toplink)::before {
+  content: "正在游玩的游戏：";
+  position: absolute;
+  top: 14px;
+  left: var(--label-left);
+  width: 100px;
+  background-image: inherit;
+  background-position: -694px -14px;
+  font:
+    bold 11px/17px MiSansPGL,
+    sans-serif;
+  text-align: right;
+}
+
+.trial #header:has(> #header-toplink) #header-romname:empty::after {
+  content: "体验版";
+  font-family: MiSansPGL, sans-serif;
+}
+
+#inline-footer {
+  background: linear-gradient(#2c4057, #253549);
+  border-radius: 6px 6px 0 0;
+  color: #d5dfe9;
+}
+
+.logged-in-black #inline-footer {
+  background: linear-gradient(#555, #262626);
+}
+
+.logged-in-white #inline-footer {
+  background: linear-gradient(white, #ccc);
+  color: #333;
+}
+
+#inline-footer > img,
+#footer-menu-row > img[usemap] {
+  opacity: 0;
+}
+
+#inline-footer-map,
+#footer-menu-map {
+  position: absolute;
+  pointer-events: none;
+  display: grid;
+  grid-template-columns: 60px auto;
+  font:
+    bold 11px/16px MiSansPGL,
+    sans-serif;
+
+  & span:nth-of-type(even)::before {
+    content: "";
+    position: absolute;
+    margin: 3px 0 0 -8px;
+    height: 10px;
+    border-left: 1px solid currentColor;
+    opacity: 0.5;
+  }
+}
+
+#inline-footer-map {
+  left: 12px;
+  top: 8px;
+}
+
+#footer-menu-map {
+  left: 0;
+  top: 21px;
+}
+
+#inline-footer-buttons a,
+#footer-menu-row .footer-buttons {
+  line-height: 31px;
+
+  &::after {
+    content: attr(aria-label);
+  }
+}
+
+#inline-footer-buttons #inline-footer-buttons-about-campaign,
+#footer-menu-row #footer-about-campaign-link {
+  --indent: 24px;
+}
+
+.dialog-button a.dialog-button-ok::after {
+  content: "确定";
+}
+
+.dialog-button a.dialog-button-close::after {
+  content: "关闭";
+}
+
+.dialog-button a.dialog-button-register::after {
+  content: "登记";
+}
+
+.dialog-button a.dialog-button-back::after {
+  content: "返回";
+}
+
+.dialog-button a.dialog-button-wakeup::after {
+  line-height: 26px;
+}
+
+#profile-container #member-info a.sidebar-bg:not(#member-info-avatar-edit) {
+  background: linear-gradient(#525252, #2a2a2a 85%, #303030) !important;
+  color: white;
+  line-height: 27px;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+
+  & span {
+    visibility: visible;
+  }
+}
+
+#soft-package:has(> img:is([src$="/soft-trial.png"], [src$="/soft-interim.png"]))::after {
+  content: var(--trial-name, "体验版");
+  display: block;
+  font:
+    bold 14px/26px MiSansPGL,
+    sans-serif;
+  text-align: center;
+  white-space: pre;
+}
+
+#profile-container #soft-package::after {
+  position: absolute;
+  inset: 49px 5px auto;
+  background: linear-gradient(#565656, #303030);
+  border-radius: 4px;
+  color: white;
+}
+
+.language-ja #profile-container #soft-package::after {
+  --trial-name: "宝可梦梦境世界\a体验版";
+  inset-block-start: 43px;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+#main #soft-package {
+  & img:is([src$="/soft-trial.png"], [src$="/soft-interim.png"]) {
+    display: none;
+  }
+
+  &::after {
+    padding-top: 35px;
+    color: #006aab;
+    -webkit-text-stroke: 3px #f0edd6;
+    paint-order: stroke fill;
+    font-size: 20px;
+  }
+}
+
+.language-ja #main #soft-package::after {
+  --trial-name: "宝可梦全球连接\a体验版";
+  font-size: 15px;
+  padding-top: 24px;
+}
+
+#profile-container.trial .self-view :is(#pdw-slept-nickname, #pdw-slept-parent) {
+  font-family: MiSansPGL, sans-serif;
+}
+
+#profile-container #pdw-wakeup a {
+  text-align: center;
+  color: white;
+
+  & span {
+    display: none;
+  }
+}
+
+#content h2:has(> img[src$="/images/title.png"]):has(+ div > #steps) {
+  background: linear-gradient(#323232, #202020);
+  color: white;
+  border-radius: 6px;
+  padding-left: 18px;
+  font:
+    bold 18px/40px MiSansPGL,
+    sans-serif;
+
+  & img {
+    display: none;
+  }
+
+  &::after {
+    content: "登记宝可梦全球连接资料";
+  }
+}
+
+#steps > div[id^="steps-item"] {
+  background: #dedede;
+  color: #444;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  line-height: 47px;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%, 12px 50%);
+}
+
+#steps.on-step1 #steps-item1,
+#steps.on-step2 #steps-item2,
+#steps.on-step3 #steps-item3 {
+  color: white;
+  background: #343434;
+}
+
+#steps ~ #step1 .about-gsid {
+  font-size: 12px;
 }
 
 #step3-3 .for-level-0 p,
@@ -314,7 +924,7 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
   --type: "钢";
 }
 
-#pdw-slept-types .pokemon-type:not(.pokemon-type-none)::before {
+:is(#pdw-slept-types, #pokemon-window) .pokemon-type:not(.pokemon-type-none)::before {
   content: "";
   position: absolute;
   inset: 0 auto 0 2px;
@@ -325,7 +935,7 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
   transform: scaleX(62);
 }
 
-#pdw-slept-types .pokemon-type::after {
+:is(#pdw-slept-types, #pokemon-window) .pokemon-type::after {
   content: var(--type);
   position: absolute;
   inset: 0;
@@ -368,16 +978,6 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
   text-decoration: none;
 }
 
-#steps ~ div a.buttons[aria-label] {
-  display: block;
-  background-size: calc(100% * 550 / 190) 200%;
-  background-position: left top !important;
-}
-
-#steps ~ div a.buttons[aria-label]:hover {
-  background-position-y: bottom !important;
-}
-
 :is(#step1, #step2, #step3) a.buttons[aria-label]::after {
   content: attr(aria-label);
   display: grid;
@@ -391,6 +991,13 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
   font-size: 14px;
   font-weight: bold;
   text-align: center;
+}
+
+#steps ~ div a.buttons[aria-label]::after {
+  margin: 0 10px;
+  color: white;
+  background-position-x: 3%;
+  background-size: 5860% 200%;
 }
 
 #report-contents :is(.nav a, .gbu-season-selector h3, #gts-ranking-selector a) {

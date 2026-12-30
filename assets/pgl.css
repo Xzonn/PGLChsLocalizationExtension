@@ -133,7 +133,7 @@
 }
 #login-control
   :is(
-    .login-menu-profile,
+    a.login-menu-profile,
     .login-menu-mailer,
     .login-menu-customize,
     .member-info-rom-register,
@@ -154,7 +154,7 @@
 }
 #login-control
   :is(
-    .login-menu-profile,
+    a.login-menu-profile,
     .login-menu-mailer,
     .login-menu-customize,
     .member-info-rom-register,
@@ -176,7 +176,7 @@
 :is(.trial, .logged-in-black, .logged-in-white)
   #login-control
   :is(
-    .login-menu-profile,
+    a.login-menu-profile,
     .login-menu-mailer,
     .login-menu-customize,
     .member-info-rom-change,
@@ -309,7 +309,7 @@
 }
 #profile #side #login-user #avatar-change-button,
 #profile #side .side-button,
-#profile #pdw-wakeup a,
+#profile #pdw-wakeup a:not(.pdw-ui),
 .dialog-buttons
   :is(
     .dialog-buttons-register,
@@ -333,7 +333,7 @@
   vertical-align: top;
 }
 #profile #side #login-user #avatar-change-button,
-#profile #pdw-wakeup a {
+#profile #pdw-wakeup a:not(.pdw-ui) {
   line-height: 18px;
 }
 #profile #pdw-wakeup a.show-wakeup-disabled {
@@ -341,7 +341,7 @@
 }
 #profile #side #login-user #avatar-change-button:hover,
 #profile #side .side-button:hover,
-#profile #pdw-wakeup a:hover,
+#profile #pdw-wakeup a:not(.pdw-ui):hover,
 .dialog-buttons
   :is(
     .dialog-buttons-register,

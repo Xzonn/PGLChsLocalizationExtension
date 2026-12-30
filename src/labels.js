@@ -8,12 +8,46 @@ exports.common = {
   "Pokémon White Version": "宝可梦 白",
   "Pokémon Black Version 2": "宝可梦 黑２",
   "Pokémon White Version 2": "宝可梦 白２",
+  "Demo Version": "体验版",
+  "Demo version": "体验版",
+  "体験版": "体验版",
+  "Top": "返回首页",
+  "Welcome to the Pokémon Global Link.": "欢迎来到宝可梦全球连接。",
+  "The Pokémon Global Link is a website linked with the Nintendo DS™ Game Cards, Pokémon Black Version, and Pokémon White Version.":
+    "宝可梦全球连接是一个能与任天堂DS游戏《宝可梦 黑／白》联动的网站。",
+  "You need a Pokémon Trainer Club account to participate. If you already have an account, log in from the home page.":
+    "使用宝可梦全球连接需要宝可梦训练家俱乐部账号。已有账号的玩家请从首页登录。",
+  "New user? Sign up here.": "首次使用的玩家请点击这里注册。",
   "My Page": "个人主页",
   "Log Out": "退出登录",
   "logout": "退出登录",
   "Return to Top": "返回首页",
   "Home": "首页",
   "Tucked-in Pokémon": "正在熟睡的宝可梦",
+  "No Pokémon is asleep.": "没有正在熟睡的宝可梦。",
+  "ねむっているポケモンはいません。": "没有正在熟睡的宝可梦。",
+  "Please tuck in a Pokémon.": "请让宝可梦入睡。",
+  "ポケモンをねむらせてください。": "请让宝可梦入睡。",
+  "You can play.": "可以开始游玩了。",
+  "遊ぶことができます。": "可以开始游玩了。",
+  "Wait for start time.": "请等待下次开放。",
+  "アクセス受付時間待ちです。": "请等待下次开放。",
+  "Your Pokémon sleeps.": "宝可梦正在做梦。",
+  "ゆめを見ています。": "宝可梦正在做梦。",
+  "Ready to wake your Pokémon.": "宝可梦已经准备醒来了。",
+  "起きる準備に入りました。": "宝可梦已经准备醒来了。",
+  "You haven't played.": "还没有开始游玩。",
+  "まだ遊んでいません。": "还没有开始游玩。",
+  "Playing the demo version!": "正在游玩体验版。",
+  "体験版で遊んでいます。": "正在游玩体验版。",
+  "Fennel's Munna": "真菰的食梦梦",
+  "マコモのムンナ": "真菰的食梦梦",
+  "Wake up the Pokémon?": "要唤醒宝可梦吗？",
+  "ポケモンを起こしますか？": "要唤醒宝可梦吗？",
+  "The Pokémon woke up.": "已唤醒宝可梦。",
+  "ポケモンを起こしました。": "已唤醒宝可梦。",
+  "An error occurred during data processing.": "处理数据时发生错误。",
+  "データの処理中にエラーが発生しました。": "处理数据时发生错误。",
   "The most tucked-in Pokémon in this area:": "这个地区入睡次数最多的宝可梦",
   "Number of PGL members:": "宝可梦全球连接会员人数",
   "Settings for C-Gear skins, Pokédex skins, and Musical shows": "设置Ｃ装置背景、图鉴背景和音乐剧",
@@ -33,6 +67,8 @@ exports.common = {
   "How to Play": "游玩方法",
   "How to play": "游玩方法",
   "Time Left": "剩余时间",
+  "Time left:": "剩余时间：",
+  "のこり時間:": "剩余时间：",
   "のこり時間": "剩余时间",
   "The time left in your visit to the Pokémon Dream World will be shown below the game.":
     "宝可梦梦境世界的剩余游玩时间会显示在游戏画面下方。",
@@ -115,6 +151,62 @@ exports.common = {
   "パスワード": "密码",
   "ブラック・ホワイト": "黑／白",
   "ブラック２・ホワイト２": "黑２／白２",
+};
+
+exports.home = {
+  "Information": "通知",
+  "INFORMATION": "通知",
+  "More": "更多",
+  "MORE": "更多",
+  "Welcome to Pokémon Dream World Reawakened!": "欢迎来到宝可梦梦境世界复刻版！",
+  "Pokémon Dream World Reawakenedへようこそ！": "欢迎来到Pokémon Dream World Reawakened！",
+  "How to play (Manual)": "游玩方法",
+  "Select Language LANGUAGE": "选择语言",
+  "「ポケモングローバルリンク」のメンバーの数": "宝可梦全球连接会员人数",
+  "Which Game Card do you have?": "你拥有哪款游戏？",
+  "持っているソフトは？": "你拥有哪款游戏？",
+  "Are you a boy or a girl?": "你是男孩还是女孩？",
+  "あなたは男の子？ それとも女の子？": "你是男孩还是女孩？",
+  "Check Rankings and Ratings for Random Matchup battles and sign up for competitions when they are available.":
+    "查看随机对战的排名和积分，\n还可以在大赛开放报名时提交参赛申请。",
+  "Wi-Fiランダムマッチで対戦した": "在这里可以查看",
+  "ランキングやレーティングを": "Wi-Fi随机对战的",
+  "確認できる！": "排名和积分！",
+  "A dream world that unfolds in": "在宝可梦全球连接中，",
+  "the Pokémon Global Link.": "梦境世界就在你眼前展开。",
+  "You can send Pokémon and items to your game.": "可以把宝可梦和道具送到游戏中。",
+  "「ポケモングローバルリンク」に広がるゆめの世界": "这里是宝可梦全球连接的梦境世界。",
+  "なかよくなったポケモンやどうぐを": "可以把成为朋友的宝可梦和道具",
+  "ゲームに送れる！": "送到游戏中！",
+  "キャンペーンに参加する": "参加活动",
+  "Currently accessible": "现在可以进入。",
+  "アクセス受付時間中": "现在可以进入。",
+  "Access available within 1 minute": "不到1分钟即可进入。",
+  "Access available within 1 minute.": "不到1分钟即可进入。",
+  "アクセス受付時間 あと1分以内": "不到1分钟即可进入。",
+  "次回は、1分以内から受付いたします。": "不到1分钟即可进入。",
+  "Your Game Sync ID has been temporarily": "游戏同步ID已临时绑定。",
+  "registered. Visit the Pokémon DW after": "请先在任天堂DS主机上让宝可梦入睡，",
+  "tucking in a Pokémon in your Nintendo DS™ system.": "然后再次进入宝可梦梦境世界。",
+  "ゲームシンクIDコードが仮登録の状態です。「ポケットモンスターブラック・ホワイト」でポケモンをねむらせてから、もう一度アクセスしてください。":
+    "游戏同步ID已临时绑定。请在《宝可梦 黑／白》中让宝可梦入睡后，再次访问本站。",
+  "Processing registration data. Please wait a bit before trying again.":
+    "正在处理登记资料。请稍后再试。",
+  "登録情報を反映するのに時間がかかっています。しばらく時間がたってから、もう一度アクセスしてください。":
+    "更新登记资料需要一些时间。请稍后重新访问。",
+  "The Pokemon DW is currently very busy. Please try again later.":
+    "宝可梦梦境世界目前非常拥挤。请稍后再试。",
+  "We apologize for the inconvenience.": "给你带来不便，我们深表歉意。",
+  "ポケモンドリームワールドは、ただいま大変混雑しています。": "宝可梦梦境世界目前非常拥挤。",
+  "しばらく時間がたってから、もう一度アクセスしてください。": "请稍后重新访问。",
+  "Processing your membership information.": "正在处理会员资料。",
+  "Please try accessing the site later.": "请稍后重新访问。",
+  "Note: If you still get this message after several hours have passed, please contact":
+    "如果几小时后仍然显示此消息，请通过以下网址联系我们。",
+  "会員情報の処理中です。しばらく経ってから再度アクセスをお試し下さい。":
+    "正在处理会员资料。请稍后重新访问。",
+  "数時間経ってもこのメッセージが出る場合は、ポケモンだいすきクラブまでお問い合わせ下さい。":
+    "如果几小时后仍然显示此消息，请联系宝可梦俱乐部。",
 };
 
 exports.account = {
@@ -297,6 +389,126 @@ exports.account = {
 };
 
 exports.profile = {
+  "Profile": "个人主页",
+  "プロフィール": "个人主页",
+  "Game Registration": "绑定游戏",
+  "プレイしているソフトの情報": "正在游玩的游戏信息",
+  "Sort by name": "按昵称排序",
+  "名前順": "按昵称排序",
+  "Sort by type": "按关系排序",
+  "かんけい順": "按关系排序",
+  "Users who traded Pokémon with you.": "和你交换过宝可梦的玩家会成为“熟人”。",
+  "「ポケットモンスターブラック・ホワイト」の中でともだちコードを交換したユーザーは、「ともだち」になります。":
+    "在《宝可梦 黑／白》中互相交换过好友代码的玩家会成为“好友”。",
+  "「ポケットモンスターブラック・ホワイト」のGTS（グローバルトレードステーション）などでポケモンを交換したユーザーは、「しりあい」になります。":
+    "在《宝可梦 黑／白》中通过GTS（全球贸易中心）等方式交换过宝可梦的玩家会成为“熟人”。",
+  "※プレイしているソフトの情報が反映されるには、時間がかかる場合があります。":
+    "※正在游玩的游戏信息可能需要一些时间才能更新。",
+  "性格": "性格",
+  "さいきん、つれて行ったポケモンはいません": "最近没有带走宝可梦。",
+  "「ゆめとも」リスト": "梦境好友列表",
+  "*It may take time for the Game Card info and the Pokémon Dream World to sync up.":
+    "※游戏和宝可梦梦境世界之间的信息同步可能需要一些时间。",
+  "※プレイしているソフト、および、ポケモンドリームワールドの情報の反映には時間がかかる場合がございます。":
+    "※游戏和宝可梦梦境世界的信息可能需要一些时间才能更新。",
+  "[ゆめともを申しこんだ場合]": "发送梦境好友申请后",
+  "承認されてゆめともになると、ホームの「おしらせボード」にお知らせがとどきます。":
+    "对方同意成为梦境好友后，你会在家里的“通知板”上收到通知。",
+  "[ゆめともの申しこみが届いている場合]": "收到梦境好友申请后",
+  "このユーザーのホームに行き、「ゆめともになる」ボタンをクリックすると、ゆめともになることができます。":
+    "前往这位玩家的家，点击“成为梦境好友”按钮，就能和对方成为梦境好友。",
+  "ゆめともにならず、一週間以上を過ぎますと、ゆめともの申しこみが自動的に消えますのでご了承ください。":
+    "如果一周内没有成为梦境好友，申请就会自动删除。",
+  "Global Battle Union": "全球对战联盟",
+  "グローバルバトルユニオン": "全球对战联盟",
+  "Record": "对战成绩",
+  "対戦成績": "对战成绩",
+  "This User's Record": "查看这位玩家的对战成绩",
+  "このユーザーの対戦成績を見る": "查看这位玩家的对战成绩",
+  "Rating:": "积分：",
+  "Ranking: No.": "排名：",
+  "Favorite Battle": "喜爱的对战视频",
+  "●Video Number:": "●视频编号：",
+  "●ビデオナンバー": "●视频编号",
+  "Register your favorite Battle Video Number.": "可以登记自己喜欢的对战视频的编号。",
+  "自分のお気に入りのバトルビデオの ナンバー（12ケタ）を登録できます。":
+    "可以登记自己喜欢的对战视频的编号（12位数字）。",
+  "あなたのアバターを設定できます": "可以在这里设置自己的头像。",
+  'Privacy settings for the demo version will be set to "Nobody" regardless of the settings selected.':
+    "无论选择哪种公开范围，体验版的个人主页都不会公开。",
+  "現在、体験版をプレイ中です。 体験版はプロフィールの公開範囲が「非公開」となっております。公開範囲を変更するには、ポケモングローバルリンク上でゲームシンクIDコードを登録してください。":
+    "你正在游玩体验版。体验版的个人主页不公开。如需更改公开范围，请在宝可梦全球连接登记游戏同步ID。",
+  "メールアドレス、パスワードの変更、メールマガジンの登録・削除 は、":
+    "如需更改电子邮箱地址、密码或订阅、退订电子杂志，请前往",
+  "より変更してください。": "进行设置。",
+  "Accessibility": "辅助功能",
+  "アクセシビリティ": "辅助功能",
+  "Show time left": "显示剩余时间",
+  "のこり時間を表示": "显示剩余时间",
+  "Reduce motion": "减少动态效果",
+  "動きを減らす": "减少动态效果",
+  "Use dyslexia-friendly font": "使用适合阅读障碍者的字体",
+  "ディスレクシア向けフォントを使う（英数字のみ）":
+    "使用适合阅读障碍者的字体（仅限英文字母和数字）",
+  "Increase contrast": "提高对比度",
+  "コントラストを上げる": "提高对比度",
+  "Outline the item selected by keyboard": "为键盘选中的项目显示边框",
+  "キーボードで選択中の項目を枠で囲む": "为键盘选中的项目显示边框",
+  "Underline links": "为链接添加下划线",
+  "リンクに下線を引く": "为链接添加下划线",
+  "Choose color-blind filter": "选择色觉辅助滤镜",
+  "色覚サポートフィルターを選ぶ": "选择色觉辅助滤镜",
+  "Protanopia": "红色盲",
+  "1型色覚": "红色盲",
+  "(trouble seeing red)": "（难以辨认红色）",
+  "（赤が見えにくい）": "（难以辨认红色）",
+  "Deuteranopia": "绿色盲",
+  "2型色覚": "绿色盲",
+  "(trouble seeing green)": "（难以辨认绿色）",
+  "（緑が見えにくい）": "（难以辨认绿色）",
+  "Tritanopia": "蓝色盲",
+  "3型色覚": "蓝色盲",
+  "(trouble seeing blue)": "（难以辨认蓝色）",
+  "（青が見えにくい）": "（难以辨认蓝色）",
+  "Unlink Game Sync ID": "解除游戏同步ID绑定",
+  "ゲームシンクIDの登録解除": "解除游戏同步ID绑定",
+  "After unlinking a Game Sync ID, you must wait 6 hours before you can unlink the same ID again. You can register and use the game again during this time.":
+    "解除游戏同步ID的绑定后，需等待6小时才能再次解除同一ID的绑定。在此期间仍可重新绑定并游玩这款游戏。",
+  "ゲームシンクIDの登録を解除すると、同じIDの登録を再び解除できるまで6時間かかります。この間もゲームシンクIDを再登録して遊ぶことができます。":
+    "解除游戏同步ID的绑定后，需等待6小时才能再次解除同一ID的绑定。在此期间仍可重新绑定并游玩这款游戏。",
+  "Choose the Game Sync ID you want to unlink from your account.":
+    "请选择要从账号中解除绑定的游戏同步ID。",
+  "登録を解除するゲームシンクIDを選んでください。": "请选择要解除绑定的游戏同步ID。",
+  "You don't have any Game Sync IDs linked to your account.": "你的账号尚未绑定任何游戏同步ID。",
+  "登録されているゲームシンクIDはありません。": "尚未绑定任何游戏同步ID。",
+  "Unlink": "解除绑定",
+  "登録解除": "解除绑定",
+  "Game version unknown": "未知游戏版本",
+  "ゲームのバージョン不明": "未知游戏版本",
+  "Unlinking is permanent.": "解除绑定后无法撤销。",
+  "登録解除は取り消すことができません。": "解除绑定后无法撤销。",
+  "All Dream World progress for this Game Sync ID, including Dream Points, items, Pokémon waiting to be sent, and your uploaded save backups for this game, will be deleted and can't be recovered. Your other linked games and your Global Link account won't be affected. You can use the same Game Sync ID again, but you will have to start over. Gifts you have already claimed may not be available again. Your saved game on your Nintendo DS system won't be deleted.":
+    "这个游戏同步ID的所有梦境世界进度（包括梦境点数、道具和等待发送的宝可梦）以及你为这款游戏上传的存档备份都会被删除，且无法恢复。其他已绑定的游戏和你的宝可梦全球连接账号不受影响。你可以再次使用同一个游戏同步ID，但需要从头开始。已经领取过的礼物可能无法再次领取。任天堂DS主机上的游戏存档会保留。",
+  "このゲームシンクIDのゆめポイント、どうぐ、送っていないポケモンなど、ポケモンドリームワールドのすべてのデータと、このゲームのバックアップデータが削除され、元に戻すことはできません。ほかのゲームやポケモングローバルリンクのアカウントには影響ありません。同じゲームシンクIDを再登録できますが、最初からやり直すことになります。すでに受け取ったプレゼントは再度受け取れない場合があります。ニンテンドーDS本体で遊んでいるゲームのセーブデータが削除されることはありません。":
+    "这个游戏同步ID的所有宝可梦梦境世界数据（包括梦境点数、道具和尚未发送的宝可梦）以及这款游戏的备份数据都会被删除，且无法恢复。其他游戏和宝可梦全球连接账号不受影响。你可以重新绑定同一个游戏同步ID，但需要从头开始。已经领取过的礼物可能无法再次领取。任天堂DS主机上的游戏存档会保留。",
+  "If you unlink the game you're currently using, you'll be logged out. To register this Game Sync ID again, tuck in a Pokémon with Game Sync, then register the ID as usual.":
+    "如果解除当前游戏的绑定，系统会将你登出。如需重新绑定，请先通过游戏同步让宝可梦入睡，再照常登记这个游戏同步ID。",
+  "現在使用しているゲームの登録を解除すると、ログアウトします。再登録するには、ゲームシンクでポケモンを寝かしつけてから、通常どおりゲームシンクIDを登録してください。":
+    "如果解除当前游戏的绑定，系统会将你登出。如需重新绑定，请先通过游戏同步让宝可梦入睡，再照常登记游戏同步ID。",
+  "You can register and switch Game Sync IDs.": "可以登记或切换游戏同步ID。",
+  "ゲームシンクIDコードを登録・切り替えができます。": "可以登记或切换游戏同步ID。",
+  "● Game Sync ID：": "● 游戏同步ID：",
+  "● ゲームシンクIDコード：": "● 游戏同步ID：",
+  'You can check your ID by tapping "GAME SYNC SETTINGS" at the main menu after you\'ve reached a certain point in your adventure in Pokémon Black Version or Pokémon White Version.':
+    "在《宝可梦 黑／白》中将冒险推进到一定程度后，在主菜单中触摸“游戏同步设置”即可查看ID。",
+  "ゲームシンクIDコードは「ポケットモンスターブラック」「ポケットモンスターホワイト」である程度冒険をすすめると、タイトルメニュー→「ゲームシンクせってい」から、見ることができます。":
+    "在《宝可梦 黑／白》中将冒险推进到一定程度后，在主菜单中选择“游戏同步设置”即可查看游戏同步ID。",
+  "Each Pokémon Trainer Club account can have one Game Sync ID for both Pokémon Black Version and Pokémon White Version.":
+    "每个宝可梦训练家俱乐部账号可以分别绑定《宝可梦 黑》和《宝可梦 白》各一个游戏同步ID。",
+  "1人分の「ポケモンだいすきクラブ」メンバーIDに、「ポケットモンスターブラック」「ポケットモンスターホワイト」のソフト1本分ずつのゲームシンクIDコードを登録できます。":
+    "每个宝可梦俱乐部会员ID可以分别绑定《宝可梦 黑》和《宝可梦 白》各一个游戏同步ID。",
+  "The ID can't be changed once registered.": "ID一经登记便无法更改。",
+  "※一度登録したゲームシンクIDコードは変更できません。": "※游戏同步ID一经登记便无法更改。",
   "Reawakened設定": "复刻版设置",
   "ひかるポケモンを表示": "显示异色宝可梦",
   "パッチールのぶちを表示": "显示晃晃斑的斑点花纹",
@@ -394,6 +606,8 @@ exports.census = {
   "世界でもっともつり好きな地域は・・・": "全球最喜欢钓鱼的地区是……",
   "世界でもっとも自分の家で休むことが多い地域は・・・": "全球最常在自己家里休息的地区是……",
   "世界でもっともたくさんポケモンをつかまえている地域は・・・": "全球捕捉宝可梦数量最多的地区是……",
+  "世界でもっともポケモンをつかまえられなかったことが多い地域は・・・":
+    "全球捕捉宝可梦失败次数最多的地区是……",
   "世界でもっとも１日でたくさんポケモンをつかまえた地域は・・・":
     "全球一天内捕捉宝可梦数量最多的地区是……",
   "Top Battle Locations": "宝可梦对战次数最多的地区",
@@ -406,6 +620,7 @@ exports.census = {
   "Top Fishing Locations": "钓鱼次数最多的地区",
   "Top Heal-at-Home Locations": "在自己家里休息次数最多的地区",
   "Top Capturing Locations": "捕捉宝可梦数量最多的地区",
+  "Top Escaping Locations": "捕捉宝可梦失败次数最多的地区",
   "Top Capture-per-day Locations": "每天捕捉宝可梦数量最多的地区",
   "Most Tucked-In Pokémon": "入睡次数最多的宝可梦",
 };
@@ -445,6 +660,29 @@ exports.wifi = {
 };
 
 exports.register = {
+  "● You need a PGL Nickname separate from the Pokémon Trainer Club screen name.":
+    "● 除了宝可梦训练家俱乐部的昵称，你还需要一个PGL昵称。",
+  "● The PGL will use the info you provided to register with the Pokémon Trainer Club.":
+    "● 宝可梦全球连接会使用你注册宝可梦训练家俱乐部账号时填写的资料。",
+  "● PGL Nickname": "● PGL昵称",
+  "(4–15 letters/numbers)": "（4至15个英文字母或数字）",
+  "Entry Required": "必填",
+  "● Game Sync ID": "● 游戏同步ID",
+  "More details.": "查看详情",
+  "Understanding Game Sync IDs": "关于游戏同步ID",
+  "The following information will be registered.": "即将登记以下资料。",
+  'If it\'s OK, please click "Register."': "确认无误后，请点击“登记”。",
+  "Please register your ID when a Pokémon has been tucked in.": "请在宝可梦入睡后登记ID。",
+  "You can register your Game Sync ID by clicking “Profile” and then “Game Registration.”":
+    "在“个人主页”中点击“绑定游戏”，即可登记游戏同步ID。",
+  "Please visit Pokemon.com to check the settings on your Profile.":
+    "请前往Pokemon.com查看个人主页设置。",
+  "Your PGL privacy settings are managed on your Pokemon.com Profile page. To view and change your settings, please visit Pokemon.com.":
+    "宝可梦全球连接的隐私设置由Pokemon.com个人资料页面管理。请前往Pokemon.com查看或更改设置。",
+  "Remember that you can register one Game Sync ID each for Pokémon Black Version, Pokémon White Version, Pokémon Black Version 2, and Pokémon White Version 2 on your PGL Profile.":
+    "在个人主页中，可以分别绑定《宝可梦 黑》《宝可梦 白》《宝可梦 黑２》《宝可梦 白２》各一个游戏同步ID。",
+  "また、プロフィールページでは「ポケットモンスターブラック」「ポケットモンスターホワイト」「ポケットモンスターブラック２」「ポケットモンスターホワイト２」それぞれ1本分のゲームシンクIDコードを登録できます。":
+    "此外，在个人主页中，可以分别绑定《宝可梦 黑》《宝可梦 白》《宝可梦 黑２》《宝可梦 白２》各一个游戏同步ID。",
   "ポケモングローバルリンク登録": "登记宝可梦全球连接资料",
   "登録": "登记",
   "あとからでも登録できます。": "以后也可以绑定。",
@@ -489,6 +727,11 @@ exports.register = {
 };
 
 exports.ui = {
+  footer: ["关于本站", "宝可梦梦境世界拥挤程度", "隐私政策", "特别鸣谢"],
+  lastSleep: "上次入睡时间：$1月$2日 $3",
+  lastVisit: "上次访问时间为$1月$2日 $3。",
+  afterHours: "再过$1小时即可进入。",
+  afterMinutes: "再过$1分钟即可进入。",
   type: "属性",
   relation: "关系",
   visibility: ["所有人", "仅好友", "不公开"],
@@ -499,6 +742,13 @@ exports.ui = {
   editAccount: "如需更改其他账号资料，请前往",
   steps: ["登记", "确认", "登记完成"],
   buttons: {
+    "header-toplink": "首页",
+    "inline-footer-buttons-about-campaign": "参加方法",
+    "inline-footer-buttons-help": "游玩方法",
+    "inline-footer-buttons-languages": "选择语言",
+    "footer-about-campaign-link": "参加方法",
+    "footer-manual-link": "游玩方法",
+    "footer-language-selector": "选择语言",
     "step1-next-button": "同意上述内容",
     "step2-prev-button": "返回",
     "step2-next-button": "登记",
@@ -540,7 +790,7 @@ exports.registrationText = {
   "#step3-3 .for-level-0 p:only-of-type": demo.join("\n\n"),
   "#step3-3 .for-level-0 p:first-of-type:not(:last-of-type)": demo[0],
   "#step3-3 .for-level-0 p:nth-of-type(2)": demo[1],
-  "#step3-3 .for-level-0 p:nth-of-type(3)": demo[2],
+  "#step3-3 .for-level-0 p:nth-of-type(3):last-of-type": demo[2],
   "#step3-3 .for-level-1 p:last-child":
     "请在《宝可梦 黑／白》或《宝可梦 黑２／白２》中让宝可梦入睡后，再次访问宝可梦全球连接，就可以使用与存档联动的功能。",
   "#step3-3 .for-level-2 p:last-child:has(.game-card-name)":
