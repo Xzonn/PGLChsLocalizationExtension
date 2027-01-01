@@ -1,6 +1,6 @@
 const { readFileSync } = require("node:fs");
 const { parse } = require("acorn");
-const { census, englishMessages, ...page } = require("./labels.js");
+const { campaigns, census, englishMessages, ...page } = require("./labels.js");
 
 const messages = {};
 const shared = "assets/site/shared.pokemon-gl.com/";
@@ -15,6 +15,19 @@ for (const directory of ["assets/global", "top/assets", "profile/assets", "repor
   }
 }
 const site = {
+  campaigns,
+  campaignGame: "适用游戏",
+  campaignLanguage: "适用语言",
+  international: "国际版",
+  campaignPassword: "暗号：",
+  campaignSerial: "序列号：",
+  welcome: page.home["Welcome to Pokémon Dream World Reawakened!"],
+  welcomeBody: [
+    "时隔近13年，我们很高兴能再次为大家带来宝可梦梦境世界。",
+    "让宝可梦入睡，结识新的宝可梦伙伴，种植树果，装饰自己的小屋吧！",
+    "别忘了到活动页面领取礼物！",
+    "Dream World Reawakened是未经官方授权的爱好者项目。宝可梦的版权归任天堂、Creatures和GAME FREAK所有。",
+  ].join("\n\n"),
   census,
   englishMessages,
   trial: "体验版",

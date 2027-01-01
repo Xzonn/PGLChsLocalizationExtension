@@ -50,6 +50,33 @@ function localizeData(record) {
     return;
   }
   const { tables, census, notices } = locale;
+  if (record.campaign_list) {
+    record.games_title = locale.campaignGame;
+    record.regions_title = locale.campaignLanguage;
+  }
+  if (record.regions && record.campaign_name) {
+    for (const region of record.regions) {
+      if (region.name === "International" || region.name === "海外")
+        region.name = locale.international;
+    }
+  }
+  if (record.campaign_name && Object.hasOwn(locale.campaigns, record.campaign_id)) {
+    const [title, body] = locale.campaigns[record.campaign_id];
+    record.campaign_name = title;
+    if (record.campaign_body) {
+      const code = record.campaign_body.match(/\n\n(Password: |Serial number: |あいことば：)(.+)$/);
+      record.campaign_body = body;
+      if (code) {
+        const label =
+          code[1] === "Serial number: " ? locale.campaignSerial : locale.campaignPassword;
+        record.campaign_body += "\n\n" + label + code[2];
+      }
+    }
+  }
+  if (Number(record.news_id) === 1000 && record.title) {
+    record.title = locale.welcome;
+    if (record.description) record.description = locale.welcomeBody;
+  }
   const item = record.pokeitem_id ?? record.item_id ?? record.kinomi_id;
   if (Object.hasOwn(census, record.lead)) record.lead = census[record.lead];
   if (Object.hasOwn(census, record.title)) record.title = census[record.title];
@@ -357,7 +384,11 @@ function installGameTranslations() {
         const form = init?.body ?? (request && (await request.clone().text()));
         api = new URLSearchParams(form).get("p");
       }
-      if (!/^(pdw\.(home|croft|dreamland|item|interior)|pgl\.member\.profile)\./.test(api)) {
+      if (
+        !/^(pdw\.(home|croft|dreamland|item|interior|campaign)|pgl\.(member\.profile|news))\./.test(
+          api
+        )
+      ) {
         return fetchOriginal(input, init);
       }
     }
@@ -397,6 +428,13 @@ function installMessages() {
   };
 }
 
+function translateTrialPokemon(data) {
+  if (Number(data.pokemon_no) !== 517) return;
+  data.pokemon_nickname = PGL.Text.get("trial.pokemon.nickname");
+  data.oyaname = PGL.Text.get("trial.pokemon.ot");
+  data.type1 = "Psychic";
+}
+
 function installPGL() {
   const { tables } = locale;
   const initHtml = PGL.prototype._initHtml2;
@@ -406,7 +444,10 @@ function installPGL() {
   };
   const getApi = PGL.prototype.getApi;
   PGL.prototype.getApi = function (api, params, callback, onError) {
-    if (api === "pgl.journal.census") callback = [localizeData, callback];
+    if (api === "pgl.journal.census" || api === "pgl.news.news_list")
+      callback = [localizeData, callback];
+    if (api === "pgl.member.profile.my_pdw_profile_by_pgl" && this.level === PGL.TRIAL)
+      callback = [translateTrialPokemon, callback];
     return getApi.call(this, api, params, callback, onError);
   };
   const states = PGL.PDW.prototype.getStates;
@@ -425,7 +466,7 @@ function installPGL() {
     if (
       !display.pokemon_profile &&
       this.level === PGL.TRIAL &&
-      Number(this.member.pokemon_no) === 517 &&
+      (Number(this.member.pokemon_no) === 517 || this.member.first_flag === 0) &&
       !new URLSearchParams(location.search).has("id")
     ) {
       display.pokemon_profile = PGL.Text.get("global.fennels_munna");
@@ -474,7 +515,7 @@ document.addEventListener(
           if (api === "pgl.top.index") {
             const callback = args[0];
             args[0] = (data) => {
-              localizeData(data.census_list);
+              localizeData(data);
               const games = locale.tables.game.id;
               data.game_names = {
                 black: games[21],
@@ -490,10 +531,7 @@ document.addEventListener(
           ) {
             const callback = args[1];
             args[1] = (data) => {
-              if (Number(data.pokemon_no) === 517) {
-                data.pokemon_nickname = PGL.Text.get("trial.pokemon.nickname");
-                data.oyaname = PGL.Text.get("trial.pokemon.ot");
-              }
+              translateTrialPokemon(data);
               callback(data);
             };
           }

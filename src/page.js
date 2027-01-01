@@ -44,14 +44,13 @@ const words = {
   ...notices,
   ...common,
   ...(section === "" && home),
-  ...(isAccount && account),
+  ...((isAccount || section === "profile") && account),
   ...(section === "profile" && profile),
   ...(section === "register" && register),
   ...(section === "report" && report),
   ...(section === "wifi" && wifi),
   ...pageWords,
 };
-const news = "#information li.information, .dialog-information";
 const locations = [
   "#id_country option[value]:not([value=''])",
   "#place",
@@ -73,7 +72,6 @@ const locations = [
   "#global-records .scroll-map .point",
 ].join(",");
 const personal = [
-  news,
   locations,
   "script",
   "style",
@@ -113,7 +111,6 @@ const personal = [
   ".trainer",
   ".personal-message",
   ".gts-trainer-name",
-  "#save-backup-list",
   "#dialog-gbu-records h3 .value",
 ].join(",");
 const display = [
@@ -161,7 +158,11 @@ function translateText(node) {
   if (!parent || !node.data.trim() || parent.closest(personal)) return;
   const value = node.data.trim().replace(/\s+/g, " ");
   let target;
-  if (parent.matches("#pdw-slept-types .label, #pdw-pdw-info dt:has(+ #pdw-slept-types)")) {
+  if (parent.closest("#save-backup-list")) {
+    target = value.replace(/^(.+?) – /, (match, game) =>
+      names.game.text[game] ? names.game.text[game] + " – " : match
+    );
+  } else if (parent.matches("#pdw-slept-types .label, #pdw-pdw-info dt:has(+ #pdw-slept-types)")) {
     target = ui.type;
   } else if (parent.matches("th.relation, th.relation .sort-field")) {
     target = ui.relation;
@@ -169,8 +170,17 @@ function translateText(node) {
     target = ui.visibility[Array.from(parent.parentElement.children).indexOf(parent)];
   } else if (parent.matches("#id_birth_month option[value]:not([value=''])")) {
     target = Number(parent.value) + ui.month;
-  } else if (parent.matches("#pokemon-window .pokemon-weight")) {
-    target = value.replace(/ lbs?\.$/, "磅");
+  } else if (
+    parent.matches("#pokemon-window .pokemon-weight, .most-slept-pokemon .weight .value")
+  ) {
+    target = value.replace(/\s*lbs?\.?$/, "磅");
+  } else if (
+    parent.matches("#pokemon-window .pokemon-height, .most-slept-pokemon .height .value")
+  ) {
+    target = value.replace(
+      /^(\d+)'(\d+)"$/,
+      (_, feet, inches) => feet + "英尺" + Number(inches) + "英寸"
+    );
   } else if (parent.matches("#login-control .member-info .updated-at")) {
     target = value.replace(
       /^(?:Last tucked-in time: |最後にねむらせた時間：)(\d+)\/(\d+) (\d+:\d+)$/,
@@ -216,7 +226,9 @@ function translateText(node) {
 }
 
 function translateElement(element) {
-  if (element.closest(news + "," + locations)) return;
+  if (element.closest(locations)) return;
+  if (element.id === "header-toplink" && !element.hasAttribute("aria-label"))
+    element.setAttribute("aria-label", ui.buttons[element.id]);
   if (element.matches('#plugin > img[alt^="Install_Plugin_"]:not(:first-child)')) element.alt = "";
   for (const attr of ["alt", "title", "placeholder", "aria-label", "data-unknown", "data-unlink"]) {
     const value = element.getAttribute(attr)?.trim().replace(/\s+/g, " ");
@@ -376,7 +388,7 @@ document.addEventListener(
       siteLanguage ??
       stylesheet?.href.match(/\/([^/]+)\/css\/lang\.css/)?.[1] ??
       document.documentElement.lang.split("-")[0];
-    if (!["ja", "en"].includes(language)) return;
+    if (!["ja", "en"].includes(language) && !(section === "languages" && !language)) return;
     const style = new CSSStyleSheet();
     style.replaceSync(styles);
     document.adoptedStyleSheets.push(style);

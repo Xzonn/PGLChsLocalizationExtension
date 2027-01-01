@@ -504,14 +504,21 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
   white-space: nowrap;
 }
 
-#pokemon-window {
+body:has(#header-toplink) #report #global-records-general {
+  background-size:
+    0 0,
+    282px 100%;
+}
+
+#pokemon-window,
+body:has(#header-toplink) #report #global-records-general .most-slept-pokemon {
   background-size: 0 0;
 
   &::before {
     content: "";
     position: absolute;
     inset: 0;
-    background-image: inherit;
+    background-image: var(--pokemon-window, inherit);
     clip-path: path(evenodd, "M0 146H322V366H0ZM152 216H191V258H152Z");
   }
 
@@ -526,7 +533,7 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
       sans-serif;
   }
 
-  & .pokemon-window-info::before {
+  & :is(.pokemon-window-info, .image)::before {
     content: "身高\a体重";
     white-space: pre;
     color: white;
@@ -539,6 +546,7 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
     top: 216px;
     width: 39px;
     height: 42px;
+    text-align: center;
   }
 }
 
@@ -607,6 +615,10 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
 
 #contents-menu #customize {
   --row: -113px;
+}
+
+#header:has(> #header-toplink) #logo a::after {
+  content: none;
 }
 
 #header:has(> #header-toplink) {
@@ -872,58 +884,80 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
   top: 15px;
 }
 
-.pokemon-type-normal {
+.pokemon-type-normal,
+.most-slept-pokemon .type-1 {
   --type: "一般";
 }
-.pokemon-type-fire {
+.pokemon-type-fire,
+.most-slept-pokemon .type-2 {
   --type: "火";
 }
-.pokemon-type-water {
+.pokemon-type-water,
+.most-slept-pokemon .type-3 {
   --type: "水";
 }
-.pokemon-type-electric {
+.pokemon-type-electric,
+.most-slept-pokemon .type-5 {
   --type: "电";
 }
-.pokemon-type-grass {
+.pokemon-type-grass,
+.most-slept-pokemon .type-4 {
   --type: "草";
 }
-.pokemon-type-ice {
+.pokemon-type-ice,
+.most-slept-pokemon .type-8 {
   --type: "冰";
 }
-.pokemon-type-fighting {
+.pokemon-type-fighting,
+.most-slept-pokemon .type-11 {
   --type: "格斗";
 }
-.pokemon-type-poison {
+.pokemon-type-poison,
+.most-slept-pokemon .type-9 {
   --type: "毒";
 }
-.pokemon-type-ground {
+.pokemon-type-ground,
+.most-slept-pokemon .type-7 {
   --type: "地面";
 }
-.pokemon-type-flying {
+.pokemon-type-flying,
+.most-slept-pokemon .type-12 {
   --type: "飞行";
 }
-.pokemon-type-psychic {
+.pokemon-type-psychic,
+.most-slept-pokemon .type-10 {
   --type: "超能力";
 }
-.pokemon-type-bug {
+.pokemon-type-bug,
+.most-slept-pokemon .type-13 {
   --type: "虫";
 }
-.pokemon-type-rock {
+.pokemon-type-rock,
+.most-slept-pokemon .type-6 {
   --type: "岩石";
 }
-.pokemon-type-ghost {
+.pokemon-type-ghost,
+.most-slept-pokemon .type-14 {
   --type: "幽灵";
 }
-.pokemon-type-dragon {
+.pokemon-type-dragon,
+.most-slept-pokemon .type-15 {
   --type: "龙";
 }
-.pokemon-type-dark {
+.pokemon-type-dark,
+.most-slept-pokemon .type-16 {
   --type: "恶";
 }
-.pokemon-type-steel {
+.pokemon-type-steel,
+.most-slept-pokemon .type-17 {
   --type: "钢";
 }
 
+.most-slept-pokemon .types li {
+  position: relative;
+}
+
+.most-slept-pokemon .types li:not(.type-0)::before,
 :is(#pdw-slept-types, #pokemon-window) .pokemon-type:not(.pokemon-type-none)::before {
   content: "";
   position: absolute;
@@ -935,8 +969,10 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
   transform: scaleX(62);
 }
 
+.most-slept-pokemon .types li::after,
 :is(#pdw-slept-types, #pokemon-window) .pokemon-type::after {
   content: var(--type);
+  font-family: MiSansPGL, sans-serif;
   position: absolute;
   inset: 0;
   color: white;
@@ -1067,6 +1103,41 @@ a[href="/thanks"] + a[href="#pgl-zh-credits"] {
 #report #report-header a {
   font-size: 19px;
   line-height: 155px;
+}
+
+body:has(#header-toplink) #report #report-header {
+  & h1 {
+    font-size: 23px;
+    line-height: 58px;
+    text-indent: 0;
+  }
+
+  & a {
+    font-size: 14px;
+    line-height: 15px;
+  }
+
+  & :is(h1, a)::before {
+    content: none;
+  }
+}
+
+body:has(#header-toplink) #report #report-contents {
+  & h2 {
+    color: #333;
+    text-shadow: none;
+    background: none;
+    text-indent: 0;
+  }
+
+  & :is(.global-records-nav-area, #global-records-general-more) {
+    color: #333;
+    text-indent: 0;
+    white-space: nowrap;
+    &::before {
+      content: none;
+    }
+  }
 }
 
 #report

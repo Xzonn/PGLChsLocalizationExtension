@@ -307,9 +307,9 @@
 #profile :is(.tab-link, .soft-friendlist-select, .pdw-friendlist-select).selected::before {
   background: #fff;
 }
-#profile #side #login-user #avatar-change-button,
+#profile #side #login-user p.logged-in #avatar-change-button,
 #profile #side .side-button,
-#profile #pdw-wakeup a:not(.pdw-ui),
+#profile #pdw-wakeup a,
 .dialog-buttons
   :is(
     .dialog-buttons-register,
@@ -332,16 +332,16 @@
   text-decoration: none;
   vertical-align: top;
 }
-#profile #side #login-user #avatar-change-button,
-#profile #pdw-wakeup a:not(.pdw-ui) {
+#profile #side #login-user p.logged-in #avatar-change-button,
+#profile #pdw-wakeup a {
   line-height: 18px;
 }
 #profile #pdw-wakeup a.show-wakeup-disabled {
   color: #777;
 }
-#profile #side #login-user #avatar-change-button:hover,
+#profile #side #login-user p.logged-in #avatar-change-button:hover,
 #profile #side .side-button:hover,
-#profile #pdw-wakeup a:not(.pdw-ui):hover,
+#profile #pdw-wakeup a:not(.show-wakeup-disabled):hover,
 .dialog-buttons
   :is(
     .dialog-buttons-register,

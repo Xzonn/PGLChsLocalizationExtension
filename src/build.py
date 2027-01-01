@@ -361,6 +361,11 @@ def game_text():
     files[path] = {key: rows[0] if len(set(rows)) == 1 else rows for key, rows in values.items()}
   for section in ("theme", "pdw"):
     strings = files[f"{section}/assets/ja/xml/strings.xml"]
+    strings["pg_ama_4"] = "游戏同步ID已临时绑定。"
+    strings["pg_ama_5"] = (
+      "还没有通过这个游戏同步ID让宝可梦入睡。\n"
+      "请在Ｃ装置上依次触摸“Wi-Fi”和“游戏同步”，\n让宝可梦入睡后再使用此功能。"
+    )
     strings["pg_amb_2"] = (
       strings["pg_amb_2"].replace("，首次使用", "，\n首次使用").replace("，即可将", "，\n即可将")
     )
@@ -490,7 +495,7 @@ def characters(value):
 def fonts(font_dir, jjs, script, page, site, gbu):
   stem, family = FONTS[script]
   chars = characters([site, gbu])
-  chars.update("‘’“”―…※♀♂↑↓←→№★☆♥●◇○◎·Ⅱー")
+  chars.update("‘’“”―…※♀♂↑↓←→№★☆♥●◇○◎·Ⅱーéぴあ")
   page_chars = characters(page)
   for suffix, weight in (("", "Medium"), ("-Bold", "Bold")):
     font = TTFont(f"{font_dir}/{stem}-{weight}.otf")
