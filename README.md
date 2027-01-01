@@ -11,7 +11,8 @@
 
 ### 从应用商店安装
 
-尚未上架应用商店，预留。
+<a href="https://chromewebstore.google.com/detail/mnoegddgpeenjckiklkfcojoiiejfenm"><img src="./assets/chrome-web-store.png" alt="从 Chrome 应用商店获取" height="58"></a>
+<a href="https://microsoftedge.microsoft.com/addons/detail/jaiognkffgbfibmhneaakjkbnmnnmeha"><img src="./assets/microsoft-edge-addons.png" alt="从 Microsoft Edge 获取" height="58"></a>
 
 ### 手动安装
 
