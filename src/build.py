@@ -560,7 +560,7 @@ def build():
     "manifest_version": 3,
     "name": "宝可梦全球连接 中文插件",
     "author": "Xzonn",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icons": icons,
     "description": "为pkmnclassic-gl.net的宝可梦全球连接和梦境世界提供简体中文和繁体中文界面。",
     "content_scripts": [
