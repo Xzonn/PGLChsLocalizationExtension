@@ -556,13 +556,26 @@ def build():
   licenses = ["LICENSE", "THIRD_PARTY_NOTICES.txt", "assets/fonts/MiSans-License.pdf"]
   for path in licenses:
     shutil.copy(path, OUT)
+  metadata = {
+    "extensionName": {"message": "宝可梦全球连接 中文插件"},
+    "extensionDescription": {
+      "message": "为pkmnclassic-gl.net的宝可梦全球连接和梦境世界提供简体中文和繁体中文界面。"
+    },
+  }
+  locales = []
+  for locale, translations in (("zh_CN", metadata), ("zh_TW", traditional(metadata))):
+    path = f"_locales/{locale}/messages.json"
+    os.makedirs(f"{OUT}/_locales/{locale}", exist_ok=True)
+    write_json(f"{OUT}/{path}", translations)
+    locales.append(path)
   manifest = {
     "manifest_version": 3,
-    "name": "宝可梦全球连接 中文插件",
+    "default_locale": "zh_CN",
+    "name": "__MSG_extensionName__",
     "author": "Xzonn",
     "version": "1.0.1",
     "icons": icons,
-    "description": "为pkmnclassic-gl.net的宝可梦全球连接和梦境世界提供简体中文和繁体中文界面。",
+    "description": "__MSG_extensionDescription__",
     "content_scripts": [
       {
         "matches": [f"{SITE}/*"],
@@ -663,6 +676,7 @@ def build():
     )
     for name in (
       *(os.path.basename(path) for path in licenses),
+      *locales,
       *icons.values(),
       "page.js",
       "site.js",
